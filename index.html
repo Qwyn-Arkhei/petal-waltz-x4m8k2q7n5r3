@@ -842,7 +842,7 @@ function setSyms(se){
   if(!SYMS){SYMS={spring:{}};ids.forEach(function(id){SYMS.spring[id]=document.getElementById(id).innerHTML;});}
   var T=SYMS[se]||(SYMS[se]=symFor(se)||SYMS.spring);
   for(i=0;i<ids.length;i++){el=document.getElementById(ids[i]);if(el)el.innerHTML=T[ids[i]];}
-  var u=document.querySelector('#seal use');if(u){u.setAttribute('href',se==='spring'?'#sealrose':'#peony');u.setAttribute('style',se==='spring'?'filter:saturate(.3) brightness(1.2)':'filter:saturate(.55) brightness(1.12) drop-shadow(0 1px 1px rgba(0,0,0,.3))');}
+  var u=document.querySelector('#seal use');if(u){u.setAttribute('href',se==='spring'?'#sealrose':'#peony');u.setAttribute('x',25);u.setAttribute('y',25);u.setAttribute('width',50);u.setAttribute('height',50);u.setAttribute('style','opacity:.5;filter:grayscale(.8) brightness(1.4) drop-shadow(0 -.7px .5px rgba(255,255,255,.4)) drop-shadow(0 1px 1px rgba(0,0,0,.4))');}
   var tv=document.getElementById('topvine');if(tv)tv.innerHTML=corner()+corner();
 }
 function garland(p,leafCol,dotCols,dotR){var o='';p.pts.forEach(function(q,i){var x=q.x.toFixed(1),y=q.y.toFixed(1),a=(q.a*.3).toFixed(0);
@@ -1078,11 +1078,11 @@ function processAuto(){
   allEntries().forEach(function(e){
   });
   S.config.recurring.forEach(function(r){
+    if(!r.autopay)return;
     var n=r.next||r.start,g=0;
     while(n&&n<=t&&g<500){
       var nid='rc-'+r.id+'-'+n;
-      if(!ids[nid]){var k=n.slice(0,7);var base={id:nid,ts:Date.now(),date:n,amount:r.amount,purse:r.purse,cat:'Dues & Accounts',note:r.name,auto:1};
-        if(r.autopay){base.type='expense';}else{base.type='payable';base.due=n;base.status='open';}
+      if(!ids[nid]){var k=n.slice(0,7);var base={id:nid,ts:Date.now(),date:n,amount:r.amount,purse:r.purse,cat:r.cat||'Dues & Accounts',note:r.name,auto:1,type:'expense'};
         (S.months[k]=S.months[k]||[]).push(base);ids[nid]=1;mark(k);made++;}
       n=advance(r,n);g++;cfg=true;
     }
@@ -1160,8 +1160,9 @@ function vHome(){
     if((x.type==='receivable'||x.type==='payable')&&x.status==='open'&&x.due&&daysBetween(t,x.due)<=7)du.push({id:x.id,n:x.note||x.who||typeLabel(x.type),k:x.type,due:x.due,a:openOf(x),s:typeLabel(x.type)+(x.got>0?' · part-paid':'')});
     else if(x.type==='card'&&x.status!=='posted'&&x.due&&daysBetween(t,x.due)<=7)du.push({id:x.id,n:(x.cardName||'Credit letter')+': '+(x.note||'purchase'),k:'card',due:x.due,a:x.amount,s:'Letter of credit · touch to pay'});
   });
-  S.config.recurring.forEach(function(r){var nx=r.next||r.start;if(nx&&daysBetween(t,nx)<=7)du.push({id:'',n:r.name,k:'recur',due:nx,a:r.amount,s:'Standing engagement'+(r.autopay?' · settles itself':'')});});
+  S.config.recurring.forEach(function(r){var nx=r.next||r.start;if(nx&&(r.autopay||nx>t)&&daysBetween(t,nx)<=7)du.push({id:'',n:r.name,k:'recur',due:nx,a:r.amount,s:'Standing engagement'+(r.autopay?' · settles itself':'')});});
   du.sort(function(a,b){return a.due.localeCompare(b.due);});
+  h+=recurBanner();
   if(du.length){var W=['','One','Two','Three','Four','Five','Six','Seven','Eight','Nine','Ten'];var cnt=du.length<=10?W[du.length]:du.length;
     h+='<section class="page duties"><div class="dtitle">'+cnt+(du.length===1?' partner awaits':' partners await')+' you this week</div><div class="cap" style="margin:0 0 4px">The dance card of duties</div>'+du.map(function(x){var col=x.k==='receivable'?'var(--lav)':x.k==='payable'?'var(--apri)':x.k==='card'?'var(--blue)':'var(--gold)';var dd=daysBetween(t,x.due);var when=dd<0?'overdue by '+(-dd)+(dd===-1?' day':' days'):(dd===0?'today':(dd===1?'tomorrow':'in '+dd+' days'));return '<button class="mini" '+(x.id?'data-act="open" data-id="'+x.id+'"':'data-act="go" data-v="recur"')+' style="color:'+col+'"><i class="dt"></i><div class="t">'+esc(x.n)+'<small>'+x.s+' · '+when+'</small></div><span class="num">'+money(x.a)+'</span></button>';}).join('')+'</section>';}
   var wmk=today().slice(0,7),wby=monthStats(wmk).by,wl=[];CATS.forEach(function(k){var al=allowFor(k[0],wmk),sp=wby[k[0]]||0;if(al>0&&sp/al>=.85)wl.push({n:k[0],sp:sp,al:al,r:sp/al,ci:catInfo(k[0])});});
@@ -1379,7 +1380,7 @@ function vCalc(){
 }
 function vRecur(){
   var R=S.config.recurring,fq={daily:'Every day',weekly:'Every week',monthly:'Every month',yearly:'Every year'};
-  return page((R.length?'<div class="lines">'+R.map(function(r){return '<div class="line t-payable"><button class="ln" style="grid-template-columns:minmax(0,1fr) auto" data-act="editRecur" data-id="'+r.id+'"><span class="desc"><b>'+esc(r.name)+'</b><i>'+fq[r.freq]+' · next '+shortDate(r.next||r.start)+' · '+pName(r.purse)+(r.autopay?' · paid automatically':'')+'</i></span><span class="amt"><span class="num">'+money(r.amount)+'</span></span></button></div>';}).join('')+'</div>':emptyHTML('No recurring bills yet.'))+'<div class="btnrow"><button class="btn gold" data-act="newRecur">Add a standing engagement</button></div>');
+  return page(recurBanner()+(R.length?'<div class="lines">'+R.map(function(r){return '<div class="line t-payable"><button class="ln" style="grid-template-columns:minmax(0,1fr) auto" data-act="editRecur" data-id="'+r.id+'"><span class="desc"><b>'+esc(r.name)+'</b><i>'+fq[r.freq]+' · next '+shortDate(r.next||r.start)+(r.autopay?' · '+pName(r.purse)+' · paid automatically':' · reminder')+'</i></span><span class="amt"><span class="num">'+money(r.amount)+'</span></span></button></div>';}).join('')+'</div>':emptyHTML('No recurring bills yet.'))+'<div class="btnrow"><button class="btn gold" data-act="newRecur">Add a standing engagement</button></div>');
 }
 function vBook(){
   var SEC=[
@@ -1799,14 +1800,31 @@ function chargeSheet(ex){
   h+='<div class="btnrow"><button class="btn soft" data-act="closeSheet">Never mind</button><button class="btn gold" data-act="saveCharge" data-id="'+(ex?ex.id:'')+'">Seal & keep</button></div>';
   openSheet(h);
 }
+function recurDue(){var t=today();return S.config.recurring.filter(function(r){var n=r.next||r.start;return !r.autopay&&n&&n<=t;});}
+function recurBanner(){
+  var L=recurDue(),t=today();if(!L.length)return '';
+  return '<section class="page duties recurban"><div class="dtitle">'+(L.length===1?'A standing engagement awaits':L.length+' standing engagements await')+' your hand</div><div class="cap" style="margin:0 0 4px">To be paid separately, when you are ready</div>'+L.map(function(r){var n=r.next||r.start,dd=daysBetween(t,n),when=dd<0?'was due '+shortDate(n)+', '+(-dd)+(dd===-1?' day':' days')+' ago':'due today';
+    return '<button class="mini" data-act="payRecur" data-id="'+r.id+'" style="color:var(--gold)"><i class="dt"></i><div class="t">'+esc(r.name)+'<small>'+when+' · touch to pay</small></div><span class="num">'+money(r.amount)+'</span></button>';}).join('')+'</section>';
+}
+function recurPaySheet(id){
+  var r=S.config.recurring.filter(function(x){return x.id===id;})[0];if(!r)return;var n=r.next||r.start,cv=r.lastCat&&CATS.some(function(c){return c[0]===r.lastCat;})?r.lastCat:'Dues & Accounts';
+  var h='<h3>Pay '+esc(r.name)+'</h3><p class="hint">Due '+shortDate(n)+'. Choose where the coin comes from and what it concerns, and it will be written into your ledger.</p>';
+  h+='<label class="field"><span class="l">The sum</span><input class="in amtin" id="f-amount" inputmode="decimal" autocomplete="off" value="'+esc(r.amount)+'"></label>'+amtKeys('f-amount');
+  h+='<div class="field"><span class="l">Paid from</span>'+purseChips('purse',r.lastPurse||r.purse||'bpi')+'</div>';
+  h+='<div class="field"><span class="l">Concerning</span><div class="chips" id="catchips" data-name="cat" data-kind="out" data-value="'+esc(cv)+'">'+catInner(CATS,cv)+'</div></div>';
+  h+='<div class="two"><label class="field"><span class="l">Dated</span><input class="in" type="date" id="f-date" value="'+today()+'"></label><label class="field"><span class="l">A line or two</span><input class="in" id="f-note" autocomplete="off" maxlength="120" value="'+esc(r.name)+'"></label></div>';
+  h+='<div class="btnrow"><button class="btn soft" data-act="skipRecur" data-id="'+id+'">Skip this one</button><button class="btn gold" data-act="doPayRecur" data-id="'+id+'">Mark paid</button></div>';
+  openSheet(h);
+}
 function recurSheet(id){
   var r=id?S.config.recurring.filter(function(x){return x.id===id;})[0]:null;r=r||{name:'',amount:'',purse:'bpi',freq:'monthly',start:today(),autopay:false};
   var h='<h3>'+(id?'Amend the engagement':'A standing engagement')+'</h3><label class="field"><span class="l">Name</span><input class="in" id="f-name" maxlength="60" value="'+esc(r.name)+'" placeholder="e.g. Rent, Internet"></label>';
   h+='<label class="field"><span class="l">The sum</span><input class="in amtin" id="f-amount" inputmode="decimal" placeholder="0.00" value="'+esc(r.amount)+'"></label>'+amtKeys('f-amount');
   h+='<div class="field"><span class="l">How often</span>'+seg('freq',r.freq,[['daily','Daily'],['weekly','Weekly'],['monthly','Monthly'],['yearly','Yearly']])+'</div>';
   h+='<label class="field"><span class="l">'+(id?'Next date':'First date')+'</span><input class="in" type="date" id="f-date" value="'+(id?(r.next||r.start):r.start)+'"></label>';
-  h+='<div class="field"><span class="l">Paid from</span>'+purseChips('purse',r.purse)+'</div>';
-  h+='<div class="field"><span class="l">When it falls due</span>'+seg('auto',r.autopay?'yes':'no',[['no','Remind me to pay'],['yes','Pay automatically']])+'</div>';
+  h+='<div class="field"><span class="l">When it falls due</span>'+seg('auto',r.autopay?'yes':'no',[['no','Remind me to pay'],['yes','Pay automatically']])+'<p class="hint">With a reminder, a banner will ask you to pay it on the day. You choose the purse and the category only then, and nothing is written until you do.</p></div>';
+  var rcv=r.cat&&CATS.some(function(c){return c[0]===r.cat;})?r.cat:'Dues & Accounts';
+  h+='<div id="w-autof"'+(r.autopay?'':' hidden')+'><div class="field"><span class="l">Paid automatically from</span>'+purseChips('purse',r.purse||'bpi')+'</div><div class="field"><span class="l">Concerning</span><div class="chips" id="catchips" data-name="cat" data-kind="out" data-value="'+esc(rcv)+'">'+catInner(CATS,rcv)+'</div></div></div>';
   h+='<div class="btnrow">'+(id?'<button class="btn danger" data-act="delRecur" data-id="'+id+'">Release it</button>':'')+'<button class="btn gold" data-act="saveRecur" data-id="'+(id||'')+'">Seal the engagement</button></div>';
   openSheet(h);
 }
@@ -1962,7 +1980,7 @@ function clickMain(ev){
   else if(a==='etiquette'){closeSheet();go('book');}
   else if(a==='closeSheet')closeSheet();
   else if(a==='chip'){var g=el.parentElement;g.dataset.value=v;if(g.dataset.name==='sdir'){var zc=document.getElementById('catchips');if(zc){var zl=v==='in'?INCATS:CATS,zv=v==='in'?'Returned Coins':'Dues & Accounts';zc.dataset.kind=v;zc.dataset.value=zv;zc.innerHTML=catInner(zl,zv);}}if(g.dataset.name==='pdir'){var pi=document.getElementById('pc-in'),po=document.getElementById('pc-out');if(pi)pi.hidden=v!=='in';if(po)po.hidden=v==='in';var pw=document.getElementById('pc-wish');if(pw)pw.hidden=v==='in';}if(g.dataset.name==='rmode'){var rc=document.getElementById('rc-cnt');if(rc)rc.hidden=v==='back';}g.querySelectorAll('.chip').forEach(function(c){c.classList.remove('on');});el.classList.add('on');}
-  else if(a==='segSel'){var g2=el.parentElement;g2.dataset.value=v;g2.querySelectorAll('button').forEach(function(c){c.classList.remove('on');});el.classList.add('on');applyType();}
+  else if(a==='segSel'){var g2=el.parentElement;g2.dataset.value=v;g2.querySelectorAll('button').forEach(function(c){c.classList.remove('on');});el.classList.add('on');if(g2.dataset.name==='auto')show('w-autof',v==='yes');applyType();}
   else if(a==='saveEntry')saveEntry(id);
   else if(a==='open'){if(findEntry(id))detailSheet(id);}
   else if(a==='editEntry'){var f2=findEntry(id);if(!f2)return;if(f2.e.type==='card')chargeSheet(f2.e);else entrySheet(f2.e);}
@@ -1991,10 +2009,14 @@ function clickMain(ev){
   else if(a==='saveCharge'){var am=tryCalc(fv('f-amount'));if(!am||am<=0){toast('Please give a sum.');return;}var cd=fv('f-date')||today(),du=fv('f-due');if(!du||du<cd){toast('The due date should come after the purchase date.');return;}var card=S.config.cards.filter(function(x){return x.id===gv('card');})[0];if(!card)return;
     var ne={id:id||rid('e'),ts:Date.now(),date:cd,type:'card',card:card.id,cardName:card.name,amount:am,purse:card.payFrom,note:fv('f-note').trim(),due:du,status:'open'};
     if(id)replaceEntry(id,ne);else addEntry(ne);closeSheet();toast('The purchase is noted.');burst();if(du<=today())processAuto();else render();}
+  else if(a==='payRecur'){recurPaySheet(id);}
+  else if(a==='skipRecur'){var rk=S.config.recurring.filter(function(x){return x.id===id;})[0];if(rk){if(!arm(el,id))return;rk.next=advance(rk,rk.next||rk.start);persist([],true);closeSheet();toast('Skipped. It will return on its next date.');render();}}
+  else if(a==='doPayRecur'){var rp=S.config.recurring.filter(function(x){return x.id===id;})[0];if(rp){var am3=tryCalc(fv('f-amount'));if(!am3||am3<=0){toast('Please give a sum.');return;}var pu3=gv('purse');if(!pu3){toast('Choose the purse it is paid from.');return;}var dt3=fv('f-date')||today(),due3=rp.next||rp.start,ids3={};allEntries().forEach(function(e){ids3[e.id]=1;});var nid3='rc-'+rp.id+'-'+due3;if(ids3[nid3])nid3+='-'+Date.now().toString(36);
+    var mk3=dt3.slice(0,7);(S.months[mk3]=S.months[mk3]||[]).push({id:nid3,ts:Date.now(),date:dt3,type:'expense',amount:am3,purse:pu3,cat:gv('cat')||'Dues & Accounts',note:fv('f-note').trim()||rp.name,auto:1});rp.lastPurse=pu3;rp.lastCat=gv('cat')||'Dues & Accounts';rp.next=advance(rp,due3);persist([mk3],true);closeSheet();toast('Paid, and written into the ledger.');burst();render();}}
   else if(a==='newRecur')recurSheet();
   else if(a==='editRecur')recurSheet(id);
   else if(a==='saveRecur'){var nm2=fv('f-name').trim(),am2=tryCalc(fv('f-amount'));if(!nm2||!am2||am2<=0){toast('Please give a name and a sum.');return;}var dt=fv('f-date')||today(),R=S.config.recurring,r=id?R.filter(function(x){return x.id===id;})[0]:null;
-    var o={name:nm2,amount:am2,purse:gv('purse'),freq:gv('freq'),autopay:gv('auto')==='yes'};
+    var o={name:nm2,amount:am2,freq:gv('freq'),autopay:gv('auto')==='yes'};if(o.autopay){o.purse=gv('purse')||'bpi';o.cat=gv('cat')||'Dues & Accounts';}else if(!r)o.purse='bpi';
     if(r){Object.assign(r,o);r.next=dt;r.day=pd(dt).getDate();}else R.push(Object.assign({id:rid('r'),start:dt,next:dt,day:pd(dt).getDate()},o));
     persist([],true);closeSheet();toast('The bill will return on schedule.');processAuto();}
   else if(a==='delRecur'){if(!arm(el,id))return;S.config.recurring=S.config.recurring.filter(function(x){return x.id!==id;});persist([],true);closeSheet();render();}
