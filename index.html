@@ -1,4 +1,11 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>*,*::before,*::after{box-sizing:border-box}html,body{margin:0}</style>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><style>*,*::before,*::after{box-sizing:border-box}html,body{margin:0}.bellrow{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:8px;padding-top:8px;border-top:1px solid var(--edge2)}.bellrow span{font-size:.85rem;font-style:italic;color:var(--muted,#8F8294)}.bell{white-space:nowrap;flex:none;display:inline-flex;align-items:center;gap:6px;min-height:42px;padding:6px 14px;border:1px solid var(--edge2);border-radius:999px;font:italic 600 .95rem var(--display);color:var(--wine)}.bell svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}.bell.on{background:rgba(201,162,75,.18);color:var(--gold)}
+.rcpt{position:relative;margin:6px auto 12px;max-width:340px;padding:18px 20px 14px;text-align:center;background:linear-gradient(180deg,#FFFDF8,#FFF7EC);color:#43303F;border:1px solid #D9BE86;border-radius:16px;box-shadow:0 10px 26px rgba(150,110,120,.18),inset 0 0 0 5px #FFFCF6,inset 0 0 0 6px #EBDDB8;font-family:"EB Garamond",Georgia,serif}
+.rcpt .bloom{width:50px;height:50px;display:block;margin:0 auto 2px}.rcpt .rp-fl{margin:4px auto}
+.rc-b{font:600 .68rem "EB Garamond",serif;letter-spacing:.3em;text-transform:uppercase;color:#85707E}.rc-t{font:400 2.3rem/1.1 "Pinyon Script","Snell Roundhand","Apple Chancery",cursive;color:#9B4A67}
+.rc-l{font-style:italic;color:#85707E;margin-top:6px}.rc-n{font:700 1.5rem "Cormorant Garamond",Georgia,serif;margin-top:2px}.rc-a{font:700 2.3rem "Cormorant Garamond",Georgia,serif;margin:4px 0 8px}.rc-a.in{color:#3F7A58}.rc-a.out{color:#9B4A67}
+.rc-rows{border-top:1px dashed #D9BE86;padding-top:6px;text-align:left}.rc-r{display:flex;justify-content:space-between;gap:12px;padding:5px 0;border-bottom:1px dotted #D8C9CC;font-size:.95rem}.rc-r span{font-style:italic;color:#85707E}.rc-r b{font-weight:600;text-align:right}
+.rc-k{font:400 1.4rem "Pinyon Script","Snell Roundhand","Apple Chancery",cursive;color:#9B4A67;margin-top:10px}.rc-a{text-align:center}.rc-a *{font:inherit!important;color:inherit}.rc-no{font:600 .62rem "EB Garamond",serif;letter-spacing:.2em;color:#85707E;margin-top:2px}
+</style>
 <title>The Dancing Letters</title>
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
@@ -360,8 +367,8 @@ html,body{overflow-x:hidden;max-width:100%}
 .fdiv i:last-child{background:linear-gradient(90deg,#C9A85E,transparent)}
 .fdiv svg{width:18px;height:18px}
 .fleg{display:flex;justify-content:space-between;gap:6px;margin-top:2px}
-.fleg span{display:inline-flex;align-items:center;gap:2px;font:italic 600 .95rem var(--display);color:var(--ink2)}
-.fleg b{font-weight:600;color:var(--ink)}
+.fleg span{flex:1;min-width:0;justify-content:center;flex-direction:column;display:inline-flex;align-items:center;gap:3px;font:italic 600 .95rem var(--display);color:var(--ink2)}
+.fleg b{font-weight:600;color:var(--ink)}.fleg span>:first-child{flex:none}
 .bl.xs{width:24px;height:24px;margin:2px}
 #fx,#burst{overflow:hidden;clip-path:inset(0)}
 html{overflow-x:clip}body{overflow-x:clip;position:relative}
@@ -648,7 +655,9 @@ button.kvb{width:100%;background:none;border:0;border-top:1px dotted var(--edge2
     <symbol id="e-p-vault" viewBox="0 0 24 24"><path d="M3.6 10.6V9.4C3.6 6.2 7.4 4 12 4s8.4 2.2 8.4 5.4v1.2z" fill="currentColor" fill-opacity=".2"/><rect x="3.6" y="10.6" width="16.8" height="9.4" rx="1.6" fill="currentColor" fill-opacity=".1"/><path d="M8 4.7v15.2M16 4.7v15.2" stroke-opacity=".5"/><circle cx="12" cy="13.6" r="2.1" fill="currentColor" fill-opacity=".25"/><path d="M12 13v1.7"/><path d="M5.6 12.2h.01M18.4 12.2h.01M5.6 18.2h.01M18.4 18.2h.01" stroke-width="2"/></symbol>
     <symbol id="e-p-courier" viewBox="0 0 24 24"><rect x="3.4" y="6" width="17.2" height="12.4" rx="1.8" fill="currentColor" fill-opacity=".1"/><path d="M3.8 7.2L12 13.6l8.2-6.4" /><path d="M3.8 17.6l5.6-5M20.2 17.6l-5.6-5" stroke-opacity=".5"/><circle cx="12" cy="13.8" r="2.5" fill="currentColor" fill-opacity=".3"/><path d="M12 12.6l.5 1 1.1.1-.8.7.2 1.1-1-.6-1 .6.2-1.1-.8-.7 1.1-.1z" stroke-width="1"/></symbol>
     <symbol id="e-p-reticule" viewBox="0 0 24 24"><path d="M8.2 8.6c-3 2.6-4.4 6.6-3.4 9.8.6 1.9 3.5 2.8 7.2 2.8s6.6-.9 7.2-2.8c1-3.2-.4-7.2-3.4-9.8z" fill="currentColor" fill-opacity=".14"/><path d="M8.2 8.6c2.4 1.2 5.2 1.2 7.6 0"/><path d="M12 7C10.8 4.4 8.6 4.4 8.8 5.8c.2 1.1 1.8 1.2 3.2 1.2zM12 7c1.2-2.6 3.4-2.6 3.2-1.2-.2 1.1-1.8 1.2-3.2 1.2z" fill="currentColor" fill-opacity=".22"/><path d="M12 12.4l1.8 2.2-1.8 2.2-1.8-2.2z" fill="currentColor" fill-opacity=".3"/><path d="M8.4 14.6h.01M15.6 14.6h.01" stroke-width="2"/></symbol>
-    <symbol id="e-p-pin" viewBox="0 0 24 24"><path d="M5.4 17.2v2.2c0 1 3 1.9 6.6 1.9s6.6-.9 6.6-1.9v-2.2" fill="currentColor" fill-opacity=".14"/><path d="M5.4 13.4v3.8c0 1 3 1.9 6.6 1.9s6.6-.9 6.6-1.9v-3.8" fill="currentColor" fill-opacity=".14"/><ellipse cx="12" cy="13.4" rx="6.6" ry="2.1" fill="currentColor" fill-opacity=".22"/><path d="M5.4 9.6v3.8c0 1 3 1.9 6.6 1.9" stroke-opacity="0"/><path d="M12 5.2l.9 1.9 2.1.3-1.5 1.5.4 2.1-1.9-1-1.9 1 .4-2.1L9 7.4l2.1-.3z" fill="currentColor" fill-opacity=".3"/><path d="M4.6 5h.01M19.4 6.4h.01" stroke-width="2"/></symbol>
+    <symbol id="e-p-casket" viewBox="0 0 24 24"><path d="M4.6 12.2h14.8v6.4c0 .9-.7 1.6-1.6 1.6H6.2c-.9 0-1.6-.7-1.6-1.6z" fill="currentColor" fill-opacity=".14"/><path d="M4.6 12.2V9.4C4.6 7 7.9 5.2 12 5.2s7.4 1.8 7.4 4.2v2.8z" fill="currentColor" fill-opacity=".24"/><path d="M8.6 5.9c-.5 1.8-.6 4-.5 6.3M15.4 5.9c.5 1.8.6 4 .5 6.3" stroke-opacity=".5"/><path d="M12 2.2l1.7 1.9-1.7 2-1.7-2z" fill="currentColor" fill-opacity=".35"/><rect x="10.2" y="10.4" width="3.6" height="4.6" rx="1" fill="currentColor" fill-opacity=".3"/><circle cx="12" cy="12.3" r=".7"/><path d="M12 13v1"/><path d="M6.4 21.2h.01M17.6 21.2h.01M20.6 4.6h.01M3.6 7h.01" stroke-width="2"/></symbol>
+    <symbol id="e-p-chatelaine" viewBox="0 0 24 24"><path d="M6 3.4h12a1.3 1.3 0 0 1 1.3 1.3v.6A1.3 1.3 0 0 1 18 6.6H6a1.3 1.3 0 0 1-1.3-1.3v-.6A1.3 1.3 0 0 1 6 3.4z" fill="currentColor" fill-opacity=".24"/><path d="M12 6.6v3"/><path d="M6.8 6.6V12M17.2 6.6V12" stroke-opacity=".7"/><circle cx="6.8" cy="13.5" r="1.4" fill="currentColor" fill-opacity=".2"/><path d="M6.8 14.9v5M6.8 18.6h1.5M6.8 20h1.1"/><path d="M17.2 12.4l1.5 2.3a1.7 1.7 0 1 1-3 0z" fill="currentColor" fill-opacity=".3"/><path d="M9.8 9.6c-.9 1.6-1.4 3.2-1.4 5 0 2.6 1.6 4.4 3.6 4.4s3.6-1.8 3.6-4.4c0-1.8-.5-3.4-1.4-5z" fill="currentColor" fill-opacity=".16"/><path d="M9.8 9.6h4.4"/><path d="M12 13l.6 1.2 1.3.2-1 .9.3 1.3-1.2-.7-1.2.7.3-1.3-1-.9 1.3-.2z" fill="currentColor" fill-opacity=".3" stroke-width=".8"/></symbol>
+    <symbol id="e-p-pin" viewBox="0 0 24 24"><path d="M8.6 9.4c-2.6 2-4.2 4.4-4.2 6.8 0 2.4 2.2 4 5.4 4h4.4c3.2 0 5.4-1.6 5.4-4 0-2.4-1.6-4.8-4.2-6.8z" fill="currentColor" fill-opacity=".16"/><path d="M8.6 9.4c.9-1.2 2-1.5 3.4-1.5s2.5.3 3.4 1.5"/><path d="M10.4 8l-1.3-1.9M13.6 8l1.3-1.9"/><circle cx="12" cy="15" r="2.8" fill="currentColor" fill-opacity=".24"/><path d="M12 13.6v2.8M10.9 14.6h2.2"/><path d="M5.2 3.8l4 3.5" /><circle cx="4.6" cy="3.3" r="1.1" fill="currentColor" fill-opacity=".35"/><path d="M19 4.6h.01M20.2 8h.01" stroke-width="2"/></symbol>
     <symbol id="e-key" viewBox="0 0 24 24"><circle cx="8" cy="8" r="4.6" fill="currentColor" fill-opacity=".18"/><circle cx="8" cy="8" r="1.3"/><path d="M11.4 11.4L20 20M16.2 16.2l2.3-2.3M18.4 18.4l2-2"/></symbol>
     <symbol id="e-wheel" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.6" fill="currentColor" fill-opacity=".14"/><circle cx="12" cy="12" r="2.2"/><path d="M12 3.4v6.4M12 14.2v6.4M3.4 12h6.4M14.2 12h6.4M6 6l4.2 4.2M13.8 13.8L18 18M18 6l-4.2 4.2M10.2 13.8L6 18"/></symbol>
     <symbol id="e-reticule" viewBox="0 0 24 24"><path d="M5.6 10.2c0-2 2.4-3.2 6.4-3.2s6.4 1.2 6.4 3.2l1.4 8.6c0 1.2-3.2 2.4-7.8 2.4s-7.8-1.2-7.8-2.4z" fill="currentColor" fill-opacity=".16"/><path d="M5.8 10.4c2.4 1.5 10 1.5 12.4 0M9 7C9 3.2 15 3.2 15 7M10.6 14.6l-.5 3M13.4 14.6l.5 3"/></symbol>
@@ -705,8 +714,10 @@ button.kvb{width:100%;background:none;border:0;border-top:1px dotted var(--edge2
 var LS='gilded_purse_v1';
 var PURSES=[
  {id:'bpi',name:'Estate Vault',full:'The Estate Vault',line:'Your BPI',mono:'e-p-vault',color:'#5B77AE'},
- {id:'gcash',name:"Courier's Purse",full:"The Courier's Purse",line:'Your GCash',mono:'e-p-courier',color:'#5B9494'},
  {id:'maya',name:'Silken Reticule',full:'The Silken Reticule',line:'Your Maya',mono:'e-p-reticule',color:'#7B63A6'},
+ {id:'gotyme',name:'Dowry Casket',full:'The Dowry Casket',line:'Your GoTyme',mono:'e-p-casket',color:'#B8913A'},
+ {id:'gcash',name:"Courier's Purse",full:"The Courier's Purse",line:'Your GCash',mono:'e-p-courier',color:'#5B9494'},
+ {id:'mari',name:'Chatelaine Pouch',full:'The Chatelaine Pouch',line:'Your MariBank',mono:'e-p-chatelaine',color:'#C9708F'},
  {id:'cash',name:'Pin-Money Purse',full:'The Pin-Money Purse',line:'Coin in hand',mono:'e-p-pin',color:'#85684C'}];
 var CATS=[['Household & Estate','e-c-manor','#C0507A'],['Larder & Pantry','e-c-larder','#86B86A'],['Tea & Supper','e-c-tea','#E08A3C'],['Carriage & Travel','e-c-carriage','#4B7CC4'],['Modiste & Gowns','e-c-gown','#9B5FC4'],['Soirées & Tokens','e-c-soiree','#1F9A94'],['Physic & Wellbeing','e-c-physic','#E88FD0'],['Dues & Accounts','e-c-accounts','#8B5E3C'],['Vocation & Trade','e-c-quill','#27348A'],['Kin & Kindred','e-c-kin','#A9B83A'],['Chapel & Charity','e-c-chapel','#F2A7A0'],['Missing Coins','e-c-mirror','#E8575F'],['Sundries','e-c-fan','#7B8794']];
 var INCATS=[['Salary & Stipend','e-c-pay','#1F8F5A'],['Commissions','e-c-quill','#6E6AE8'],['Bonus & Gratuities','e-c-tiara','#D9B38C'],['Trade & Enterprise','e-c-scales','#6E2A3F'],['Blessing Coins','e-c-blessing','#F2C94C'],['Kin & Kindred','e-c-kin','#A9B83A'],['Returned Coins','e-c-return','#6FD0E8'],['Sundries','e-c-fan','#7B8794']];
@@ -1018,15 +1029,147 @@ function calc(str){
 }
 function tryCalc(s){try{return calc(s);}catch(e){return null;}}
 
+/* the card case: cards topped up from a purse, each with a small ledger of its own */
+var pcSel='',pcm=today().slice(0,7),bm=today().slice(0,7);
+function notCtx(e){return e.type!=='ctx';}
+function toName(e){return e.toPc?pcardName(e.toPc):(e.to?pName(e.to):'');}
+var _pa=processAuto;processAuto=function(){_pa.apply(this,arguments);try{bellRing();}catch(e){}};
+function pcards(){return S.config.pcards||(S.config.pcards=[]);}
+function pcardById(id){return pcards().filter(function(c){return c.id===id;})[0];}
+function pcardName(id){var c=pcardById(id);return c?c.name:'a card';}
+function r2(n){return Math.round(n*100)/100;}
+function pcIn(e){return e.type==='transfer'?!!e.toPc:e.dir==='in';}
+function fromName(e){return e.fromPc?pcardName(e.fromPc):pName(e.purse);}
+function pcSigned(id,upTo){
+  var c=pcardById(id),b=+(c&&c.opening)||0;
+  Object.keys(S.months).forEach(function(k){if(upTo&&k>=upTo)return;S.months[k].forEach(function(e){
+    if(e.type==='ctx'&&e.pc===id)b+=e.dir==='in'?e.amount:-e.amount;
+    else if(e.type==='transfer'&&e.toPc===id)b+=e.amount;
+    else if(e.type==='transfer'&&e.fromPc===id)b-=e.amount;});});
+  return r2(b);
+}
+function pcBal(id){return pcSigned(id,'');}
+function pcMonth(id,mk){return (S.months[mk]||[]).filter(function(e){return (e.type==='ctx'&&e.pc===id)||(e.type==='transfer'&&(e.toPc===id||e.fromPc===id));});}
+function pcHasEntries(id){return Object.keys(S.months).some(function(k){return S.months[k].some(function(e){return (e.type==='ctx'&&e.pc===id)||(e.type==='transfer'&&(e.toPc===id||e.fromPc===id));});});}
+function vCardCase(){
+  var L=pcards();
+  if(!L.length)return page(emptyHTML('No cards yet. Add one, top it up from a purse, and keep its own small ledger here.','<button class="btn gold" data-act="newPc">Add a card</button>'));
+  var tot=0,h='<div class="pair" style="grid-template-columns:1fr">'+L.map(function(c){var b=pcBal(c.id);tot+=b;return '<button class="slip crd" data-act="openPc" data-id="'+c.id+'"><span class="cap">'+esc(c.name)+(c.line?' · '+esc(c.line):'')+'</span><span class="num">'+money(b)+'</span><small>'+(c.low&&b<c.low?'Running low, below '+money(c.low)+' · ':'held upon this card · ')+'touch to open its ledger</small></button>';}).join('')+'</div>';
+  h+='<p class="pg-sub" style="margin:10px 4px">'+money(r2(tot))+' rests upon your cards. It is no longer in your purses, and what a card spends is kept in that card&rsquo;s own ledger.</p>';
+  h+='<div class="btnrow" style="margin:0"><button class="btn gold" data-act="newPc">Add a card</button></div>';
+  return page(h);
+}
+function pcLine(e){
+  var tr=e.type==='transfer',inn=pcIn(e),d=pd(e.date),pseudo={type:tr?'transfer':(inn?'income':'expense'),cat:e.cat},cm=tr?null:CATMAP[e.cat],hx=cm?cm.color:(tr?'#9A8CC4':(inn?'#5E8F6E':'#B8647A'));
+  var title=tr?(e.note||(e.toPc?'Topped up':'Returned to '+pName(e.to))):(e.note||e.cat||(inn?'A sum arrives':'A sum departs')),meta=tr?(e.toPc?'From '+pName(e.purse)+' · <em class="ccat">Top-up</em>':'To '+pName(e.to)+' · <em class="ccat">Withdrawn</em>'):(e.cat?'<em class="ccat">'+esc(e.cat)+'</em>':(inn?'Received':'Spent'));
+  return '<div class="line t-'+(inn?'income':'expense')+' cc" style="--cc:'+hx+';--ccw:'+washOf(hx,.12)+'"><button class="ln" data-act="'+(tr?'open':'openCtx')+'" data-id="'+e.id+'"><span class="dcol"><b>'+d.getDate()+'</b><i>'+d.toLocaleDateString('en-GB',{month:'short'})+'</i>'+lineIcon(pseudo)+'</span><span class="desc"><b>'+esc(title)+'</b><i>'+meta+'</i></span><span class="amt"><span class="num">'+(inn?'+':'&minus;')+'<span class="cur">&#8369;</span>'+mnum(e.amount)+'</span></span></button></div>';
+}
+function vCardLedger(){
+  var c=pcardById(pcSel);if(!c){view='cardcase';return vCardCase();}
+  var arr=pcMonth(c.id,pcm),inn=0,out=0;arr.forEach(function(e){if(pcIn(e))inn+=e.amount;else out+=e.amount;});
+  var h=page('<div class="cap">Held upon '+esc(c.name)+'</div><div class="num" style="font-size:2.6rem;margin:2px 0 6px">'+money(pcBal(c.id))+'</div><div class="mnav"><button data-act="pcprev">Earlier</button><div class="num">'+monthName(pcm)+'</div><button data-act="pcnext">Later</button></div><div class="sum2"><div><span class="cap">Arrived</span><span class="num" style="color:var(--pos)">'+money(r2(inn))+'</span></div><div><span class="cap">Departed</span><span class="num" style="color:var(--neg)">'+money(r2(out))+'</span></div></div><p class="pg-sub" style="margin-top:4px">'+money(pcSigned(c.id,pcm))+' carried in from '+monthName(prevKey(pcm)).split(' ')[0]+'</p>');
+  h+='<div class="btnrow" style="margin:0 0 6px"><button class="btn gold" data-act="topPc" data-id="'+c.id+'">'+(c.lastAmt?'Top up, the usual '+money(c.lastAmt):'Top up')+'</button><button class="btn soft" data-act="ctxNew" data-id="'+c.id+'" data-v="out">Spend</button><button class="btn soft" data-act="ctxNew" data-id="'+c.id+'" data-v="in">Received</button><button class="btn soft" data-act="wdPc" data-id="'+c.id+'">Withdraw to a purse</button></div>';
+  var cb=pcBal(c.id);if(c.low&&cb<c.low)h+='<p class="pg-sub" style="margin:0 4px 10px;font-style:italic;color:var(--gold)">A gentle whisper: this card holds '+money(cb)+', below the '+money(c.low)+' you set. Perhaps a top-up soon.</p>';
+  var cats={},ct=0;arr.forEach(function(e){if(e.type==='ctx'&&e.dir==='out'){var k=e.cat||'Sundries';cats[k]=(cats[k]||0)+e.amount;ct+=e.amount;}});
+  var cn=Object.keys(cats).sort(function(a,b){return cats[b]-cats[a];});
+  if(cn.length)h+='<h2 class="h">Spent this month<small>by category, on this card alone</small></h2>'+page(cn.map(function(k){var ci=catInfo(k),w=Math.max(4,Math.round(cats[k]/ct*100));return '<div style="margin:6px 0"><div style="display:flex;align-items:center;justify-content:space-between;gap:8px">'+med(ci.mono,ci.color,'sm')+'<span style="flex:1;margin-left:8px">'+esc(k)+'</span><span class="num">'+money(r2(cats[k]))+'</span></div><div style="height:6px;border-radius:6px;background:rgba(150,120,140,.15);margin-top:4px"><div style="height:6px;border-radius:6px;width:'+w+'%;background:'+ci.color+';opacity:.75"></div></div></div>';}).join(''));
+  h+=arr.length?page('<div class="lines">'+sortEntries(arr).map(pcLine).join('')+'</div>'):emptyHTML('Nothing has taken the floor on this card this month.');
+  h+='<div class="btnrow" style="margin:6px 0 0"><button class="btn soft" data-act="editPc" data-id="'+c.id+'">Amend this card</button></div>';
+  return h;
+}
+function pcSheet(id){
+  var c=id?pcardById(id):null;c=c||{name:'',line:'',opening:''};
+  var h='<h3>'+(id?'Amend the card':'A new card')+'</h3><label class="field"><span class="l">Its name</span><input class="in" id="f-name" maxlength="40" value="'+esc(c.name)+'" placeholder="e.g. My GoTyme card"></label>';
+  h+='<label class="field"><span class="l">A line about it (optional)</span><input class="in" id="f-line" maxlength="40" value="'+esc(c.line||'')+'" placeholder="e.g. For online shopping"></label>';
+  h+='<label class="field"><span class="l">What it already held before you began (optional)</span><input class="in amtin" id="f-open" inputmode="decimal" autocomplete="off" placeholder="0.00" value="'+esc(c.opening||'')+'"></label>'+amtKeys('f-open');
+  h+='<label class="field"><span class="l">Whisper when it falls below (optional)</span><input class="in amtin" id="f-low" inputmode="decimal" autocomplete="off" placeholder="0.00" value="'+esc(c.low||'')+'"></label>';
+  h+='<div class="btnrow">'+(id?'<button class="btn danger" data-act="delPc" data-id="'+id+'">Release it</button>':'')+'<button class="btn gold" data-act="savePc" data-id="'+(id||'')+'">'+(id?'Keep the changes':'Add the card')+'</button></div>';
+  openSheet(h);
+}
+function topSheet(pcId,ex){
+  var c=pcardById(pcId);if(!c)return;var e=ex||{purse:(c.lastPurse&&PURSES.some(function(x){return x.id===c.lastPurse;}))?c.lastPurse:PURSES[0].id,amount:c.lastAmt||'',date:today(),note:''};
+  var h='<h3>'+(ex?'Amend the top-up':'Top up '+esc(c.name))+'</h3>'+(!ex&&c.lastAmt?'<p class="hint" style="font-style:italic">Your usual top-up is filled in. Change it if today is different.</p>':'')+'<p class="hint">The coin leaves the purse you choose and arrives upon the card. It is written in the main ledger, and in the card&rsquo;s own ledger.</p>';
+  h+='<label class="field"><span class="l">The sum</span><input class="in amtin" id="f-amount" inputmode="decimal" autocomplete="off" placeholder="0.00" value="'+esc(e.amount)+'"></label>'+amtKeys('f-amount');
+  h+='<div class="field"><span class="l">Taken from</span>'+purseChips('purse',e.purse)+'</div>';
+  h+='<div class="two"><label class="field"><span class="l">Dated</span><input class="in" type="date" id="f-date" value="'+e.date+'"></label><label class="field"><span class="l">A line or two</span><input class="in" id="f-note" autocomplete="off" maxlength="120" placeholder="Top-up" value="'+esc(ex?(e.note||''):'')+'"></label></div>';
+  h+='<div class="btnrow"><button class="btn soft" data-act="closeSheet">Never mind</button><button class="btn gold" data-act="doTop" data-id="'+pcId+'" data-eid="'+(ex?ex.id:'')+'">'+(ex?'Amend & seal':'Top it up')+'</button></div>';
+  openSheet(h);
+}
+function wdSheet(pcId,ex){
+  var c=pcardById(pcId);if(!c)return;var e=ex||{to:PURSES[0].id,amount:'',date:today(),note:''};
+  var h='<h3>'+(ex?'Amend the withdrawal':'Take coin from '+esc(c.name))+'</h3><p class="hint">The coin leaves the card and returns to the purse you choose. It is written in the main ledger, and in the card&rsquo;s own ledger.</p>';
+  h+='<label class="field"><span class="l">The sum</span><input class="in amtin" id="f-amount" inputmode="decimal" autocomplete="off" placeholder="0.00" value="'+esc(e.amount)+'"></label>'+amtKeys('f-amount');
+  h+='<div class="field"><span class="l">Returned to</span>'+purseChips('purse',e.to)+'</div>';
+  h+='<div class="two"><label class="field"><span class="l">Dated</span><input class="in" type="date" id="f-date" value="'+e.date+'"></label><label class="field"><span class="l">A line or two</span><input class="in" id="f-note" autocomplete="off" maxlength="120" placeholder="Withdrawal" value="'+esc(ex?(e.note||''):'')+'"></label></div>';
+  h+='<div class="btnrow"><button class="btn soft" data-act="closeSheet">Never mind</button><button class="btn gold" data-act="doWd" data-id="'+pcId+'" data-eid="'+(ex?ex.id:'')+'">'+(ex?'Amend & seal':'Bring it home')+'</button></div>';
+  openSheet(h);
+}
+function ctxSheet(pcId,dir,ex){
+  var c=pcardById(pcId);if(!c)return;var e=ex||{amount:'',date:today(),note:'',cat:''};dir=ex?ex.dir:dir;
+  var list=dir==='in'?INCATS:CATS,cv=list.some(function(x){return x[0]===e.cat;})?e.cat:(dir==='in'?'Sundries':list[0][0]);
+  var h='<h3>'+(ex?'Amend the entry':(dir==='in'?'Coin received upon ':'A purchase with ')+esc(c.name))+'</h3><p class="hint">This stays in the card&rsquo;s own ledger. It does not touch your purses.</p>';
+  h+='<label class="field"><span class="l">The sum</span><input class="in amtin" id="f-amount" inputmode="decimal" autocomplete="off" placeholder="0.00" value="'+esc(e.amount)+'"></label>'+amtKeys('f-amount');
+  h+='<div class="field"><span class="l">Concerning</span><div class="chips" id="catchips" data-name="cat" data-kind="'+(dir==='in'?'in':'out')+'" data-value="'+esc(cv)+'">'+catInner(list,cv)+'</div></div>';
+  h+='<div class="two"><label class="field"><span class="l">Dated</span><input class="in" type="date" id="f-date" value="'+e.date+'"></label><label class="field"><span class="l">A line or two</span><input class="in" id="f-note" autocomplete="off" maxlength="120" placeholder="'+(dir==='in'?'A refund':'Tea with a dear friend')+'" value="'+esc(e.note||'')+'"></label></div>';
+  h+='<div class="btnrow"><button class="btn soft" data-act="closeSheet">Never mind</button><button class="btn gold" data-act="doCtx" data-id="'+pcId+'" data-v="'+dir+'" data-eid="'+(ex?ex.id:'')+'">'+(ex?'Amend & seal':'Seal & keep')+'</button></div>';
+  openSheet(h);
+}
+function ctxDetail(id){
+  var f=findEntry(id);if(!f)return;var e=f.e,inn=e.dir==='in';
+  var rows=[['Kind',inn?'Received upon the card':'Spent with the card'],['Card',esc(pcardName(e.pc))],['Dated',longDate(e.date)]];if(e.cat)rows.push(['Concerning',esc(e.cat)]);if(e.note)rows.push(['A line or two',esc(e.note)]);
+  var h='<h3>'+esc(e.note||(inn?'Coin received':'A purchase'))+'</h3><div class="num" style="text-align:center;font-size:2.8rem;margin:2px 0 8px">'+money(e.amount)+'</div>'+rows.map(function(r){return '<div class="kv"><span>'+r[0]+'</span><span>'+r[1]+'</span></div>';}).join('')+'<p class="hint">This belongs to the card&rsquo;s own ledger alone, and your purses are untouched.</p><div class="btnrow"><button class="btn soft" data-act="editCtx" data-id="'+id+'">Amend</button><button class="btn danger" data-act="delCtx" data-id="'+id+'">Withdraw it</button></div>';
+  openSheet(h);
+}
+/* bills of the month */
+function billsMonth(mk){
+  var R=S.config.recurring,t=today(),paid={},rows=[],end=mk+'-31';
+  allEntries().forEach(function(e){var m=/^rc-(.+)-(\d{4}-\d\d-\d\d)(-[a-z0-9]+)?$/.exec(e.id);if(m)paid[m[1]+'|'+m[2]]=e;});
+  R.forEach(function(r){var n=r.start,g=0,nx=r.next||r.start;
+    while(n&&n<=end&&g<4000){
+      if(n.slice(0,7)===mk){var pe=paid[r.id+'|'+n],st;
+        if(pe)st=(pe.type==='expense'||pe.status==='done')?'paid':'debt';else if(n<nx)st='skipped';else if(n<t)st='overdue';else if(n===t)st='due';else st='soon';
+        rows.push({r:r,date:n,e:pe,st:st});}
+      n=advance(r,n);g++;}
+  });
+  rows.sort(function(a,b){return a.date.localeCompare(b.date);});return rows;
+}
+function billsHTML(){
+  var rows=billsMonth(bm),pd2=0,wt=0;
+  rows.forEach(function(x){var a=x.e?x.e.amount:+x.r.amount||0;if(x.st==='paid')pd2+=a;else if(x.st!=='skipped')wt+=a;});
+  var lab={paid:'Paid',debt:'As a debt',skipped:'Passed by',overdue:'Overdue',due:'Due today',soon:'Soon'};
+  var h='<div class="mnav"><button data-act="bmprev">Earlier</button><div class="num">'+monthName(bm)+'</div><button data-act="bmnext">Later</button></div>';
+  h+='<div class="sum2"><div><span class="cap">Paid</span><span class="num" style="color:var(--pos)">'+money(r2(pd2))+'</span></div><div><span class="cap">Still waiting</span><span class="num" style="color:var(--neg)">'+money(r2(wt))+'</span></div></div>';
+  if(!rows.length)return '<div class="cap" style="margin-top:6px">The bills of the month</div>'+h+'<p class="pg-sub" style="margin:8px 0 14px">No standing engagement falls in this month.</p>';
+  h+='<div class="lines">'+rows.map(function(x){
+    var d=pd(x.date),a=x.e?x.e.amount:+x.r.amount||0,hx=x.st==='paid'?'#5E8F6E':(x.st==='overdue'?'#B8647A':'#C0A050'),act=x.e?'open':((x.st==='due'||x.st==='overdue')?'payRecur':'editRecur'),aid=x.e?x.e.id:x.r.id;
+    return '<div class="line t-expense cc'+(x.st==='paid'?' done':'')+'" style="--cc:'+hx+';--ccw:'+washOf(hx,.12)+'"><button class="ln" data-act="'+act+'" data-id="'+aid+'"><span class="dcol"><b>'+d.getDate()+'</b><i>'+d.toLocaleDateString('en-GB',{month:'short'})+'</i>'+lineIcon({type:'expense',cat:'Dues & Accounts'})+'</span><span class="desc"><b>'+esc(x.r.name)+'</b><i>'+(x.st==='paid'&&x.e?'Paid '+shortDate(x.e.date)+' from '+pName(x.e.purse):(x.r.varies?'amount varies':'a standing engagement'))+'</i></span><span class="amt"><span class="num">'+money(a)+'</span><span class="stamp">'+lab[x.st]+'</span></span></button></div>';}).join('')+'</div>';
+  return '<div class="cap" style="margin-top:6px">The bills of the month</div>'+h;
+}
+/* the bell */
+function bellOn(){try{return localStorage.getItem('gp_bell')==='1'&&typeof Notification!=='undefined'&&Notification.permission==='granted';}catch(e){return false;}}
+function bellToggle(){
+  if(typeof Notification==='undefined'){toast('This device does not let the app ring a bell. The banner will wait for you instead.');return;}
+  if(bellOn()){try{localStorage.setItem('gp_bell','0');}catch(e){}toast('The bell is laid to rest.');render();return;}
+  var done=false,fin=function(p){if(done)return;done=true;if(p==='granted'){try{localStorage.setItem('gp_bell','1');}catch(e){}toast('The bell will ring when you open the app on a due day.');bellRing(true);}else toast('The device did not allow it. You can allow notifications for this app in its settings.');render();};
+  try{var rq=Notification.requestPermission(fin);if(rq&&rq.then)rq.then(fin);}catch(e){toast('This device does not let the app ring a bell.');}
+}
+function bellRing(force){
+  if(!bellOn())return;var L=recurDue();if(!L.length)return;var td=today();
+  try{if(!force&&localStorage.getItem('gp_belld')===td)return;localStorage.setItem('gp_belld',td);}catch(e){}
+  var tt='A standing engagement is due',opt={body:L.map(function(r){return r.name;}).join(', ')+(L.length===1?' awaits your hand.':' await your hand.'),icon:'icon-192.png',tag:'dl-recur'};
+  try{if(navigator.serviceWorker&&navigator.serviceWorker.ready){navigator.serviceWorker.ready.then(function(reg){reg.showNotification(tt,opt);}).catch(function(){try{new Notification(tt,opt);}catch(x){}});}else{new Notification(tt,opt);}}catch(e){}
+}
+function bellRow(){var on=bellOn();return '<div class="bellrow"><span>'+(on?'The bell will ring on a due day, when the app is opened.':'A quiet bell on the due day, if your device allows it.')+'</span><button class="bell'+(on?' on':'')+'" data-act="bell" aria-pressed="'+(on?'true':'false')+'"><svg viewBox="0 0 24 24"><path d="M6 16.5c1.2-1 1.7-2.4 1.7-4.4V10a4.3 4.3 0 0 1 8.6 0v2.1c0 2 .5 3.4 1.7 4.4z"/><path d="M10.2 19.2a2 2 0 0 0 3.6 0M12 4.3V3"/></svg>'+(on?'Bell on':'Ring a bell')+'</button></div>';}
+
 /* storage */
-function normCfg(c){c=c||{};return {openings:Object.assign({bpi:0,gcash:0,maya:0,cash:0},c.openings||{}),openingSet:!!c.openingSet,cards:c.cards||[],recurring:c.recurring||[],allowances:c.allowances||{},wishes:c.wishes||[],plan:{income:((c.plan&&c.plan.income)||[]),items:((c.plan&&c.plan.items)||[])}};}
+function normCfg(c){c=c||{};return {openings:Object.assign({bpi:0,gcash:0,maya:0,mari:0,gotyme:0,cash:0},c.openings||{}),openingSet:!!c.openingSet,cards:c.cards||[],pcards:c.pcards||[],recurring:c.recurring||[],allowances:c.allowances||{},wishes:c.wishes||[],plan:{income:((c.plan&&c.plan.income)||[]),items:((c.plan&&c.plan.items)||[])}};}
 function clone(o){return JSON.parse(JSON.stringify(o===undefined?null:o));}
 function nextKey(k){var a=k.split('-');var x=new Date(+a[0],+a[1],1);return x.getFullYear()+'-'+('0'+(x.getMonth()+1)).slice(-2);}
 var DUEC=null;
 function settledDues(){if(DUEC)return DUEC;DUEC={};Object.keys(S.months).forEach(function(k){S.months[k].forEach(function(e){if((e.type==='payable'||e.type==='receivable')&&e.status==='done'){var m=(e.settleDate||e.date).slice(0,7);(DUEC[m]=DUEC[m]||[]).push(e);}});});return DUEC;}
 function pOf(e){return e.type==='payable'?(e.settlePurse||e.purse):e.purse;}
 function outItems(mk){return (S.months[mk]||[]).filter(function(e){return e.type==='expense';}).concat((settledDues()[mk]||[]).filter(function(e){return e.type==='payable'&&e.cat;}));}
-function monthStats(mk){var arr=S.months[mk]||[],inc=0,exp=0,by={},n=arr.length;arr.forEach(function(e){if(e.type==='income')inc+=e.amount;else if(e.type==='expense'){exp+=e.amount;by[e.cat||'Sundries']=(by[e.cat||'Sundries']||0)+e.amount;}});(settledDues()[mk]||[]).forEach(function(e){if(e.type==='payable'&&e.cat)by[e.cat]=(by[e.cat]||0)+e.amount;});var s0=summary(mk),s1=summary(nextKey(mk)),st=0,en=0;PURSES.forEach(function(p){st+=s0.op[p.id]||0;en+=s1.op[p.id]||0;});var cats=Object.keys(by).map(function(c){return [c,by[c]];}).sort(function(a,b){return b[1]-a[1];});return {inc:inc,exp:exp,by:by,cats:cats,start:st,end:en,n:n};}
+function monthStats(mk){var arr=(S.months[mk]||[]).filter(notCtx),inc=0,exp=0,by={},n=arr.length;arr.forEach(function(e){if(e.type==='income')inc+=e.amount;else if(e.type==='expense'){exp+=e.amount;by[e.cat||'Sundries']=(by[e.cat||'Sundries']||0)+e.amount;}});(settledDues()[mk]||[]).forEach(function(e){if(e.type==='payable'&&e.cat)by[e.cat]=(by[e.cat]||0)+e.amount;});var s0=summary(mk),s1=summary(nextKey(mk)),st=0,en=0;PURSES.forEach(function(p){st+=s0.op[p.id]||0;en+=s1.op[p.id]||0;});var cats=Object.keys(by).map(function(c){return [c,by[c]];}).sort(function(a,b){return b[1]-a[1];});return {inc:inc,exp:exp,by:by,cats:cats,start:st,end:en,n:n};}
 var S={config:normCfg(),months:{}};
 var db=null,loaded=false,autoRan=false,chain=Promise.resolve(),pending=0;
 var duesWho='',calcShow='',duesView=(function(){try{return localStorage.getItem('gp_dview')==='table'?'table':'list';}catch(x){return 'list';}})();
@@ -1045,7 +1188,7 @@ function persist(keys,cfg){
     return p;
   }).catch(function(err){try{saveLocal();}catch(x){}toast('The archive did not answer: '+((err&&err.message)||'try once more')+'.');}).then(function(){pending=Math.max(0,pending-1);});
 }
-function allEntries(){var o=[];Object.keys(S.months).forEach(function(k){o=o.concat(S.months[k]);});return o;}
+function allEntries(){var o=[];Object.keys(S.months).forEach(function(k){S.months[k].forEach(function(e){if(e.type!=='ctx')o.push(e);});});return o;}
 function findEntry(id){for(var k in S.months){var i=S.months[k].findIndex(function(e){return e.id===id;});if(i>=0)return {k:k,i:i,e:S.months[k][i]};}return null;}
 function addEntry(e){var k=e.date.slice(0,7);(S.months[k]=S.months[k]||[]).push(e);persist([k]);}
 function removeEntry(id){var f=findEntry(id);if(!f)return;S.months[f.k].splice(f.i,1);persist([f.k]);}
@@ -1110,7 +1253,7 @@ function lineHTML(e,action){
   var t=e.type,title,meta,stamp='',cls='line t-'+t,open=e.status==='open',d=pd(e.date);
   if(t==='income'){title=e.note||'A sum arrives';meta='Into '+pName(e.purse)+(e.cat?' · <em class="ccat">'+esc(e.cat)+'</em>':'');}
   else if(t==='expense'){title=e.note||('<em class="ccat">'+esc(e.cat||'A sum departs')+'</em>');meta='From '+pName(e.purse)+(e.note&&e.cat?' · <em class="ccat">'+esc(e.cat)+'</em>':'');}
-  else if(t==='transfer'){title=e.note||'Carried across';meta=pName(e.purse)+' to '+pName(e.to);}
+  else if(t==='transfer'){title=e.note||(e.toPc?'Topped up '+pcardName(e.toPc):(e.fromPc?'Withdrawn from '+pcardName(e.fromPc):'Carried across'));meta=fromName(e)+' to '+toName(e);}
   else if(t==='receivable'){title=e.note||e.who||'Lent coin';meta=(e.who&&e.note?esc(e.who)+' · ':'')+(e.purse?'Lent from '+pName(e.purse):'Lent')+(e.cat?' · <em class="ccat">'+esc(e.cat)+'</em>':'')+(e.due?' · expected '+shortDate(e.due):'')+(e.got&&e.status==='open'?' · '+money(openOf(e))+' still waits':'');stamp=e.status==='done'?'Received':(isLate(e)?'Overdue':'Awaiting');}
   else if(t==='payable'){title=e.note||e.who||'A debt of honour';meta=(e.who&&e.note?esc(e.who)+' · ':'')+((e.settlePurse||e.purse)?'To pay from '+pName(e.settlePurse||e.purse):'Owed')+(e.cat?' · <em class="ccat">'+esc(e.cat)+'</em>':'')+(e.due?' · due '+shortDate(e.due):'')+(e.got&&e.status==='open'?' · '+money(openOf(e))+' still owed':'');stamp=e.status==='done'?'Paid':(isLate(e)?'Overdue':'Unpaid');}
   else if(t==='card'){title=e.note||'Card purchase';meta=esc(e.cardName||'Card')+' · due '+shortDate(e.due);stamp=e.status==='posted'?'Paid':(cardLate(e)?'Overdue':(e.due===today()?'Due today':'Awaiting'));}
@@ -1148,7 +1291,7 @@ function vHome(){
   var carry=PURSES.reduce(function(s2,p){return s2+(sm.op[p.id]||0);},0);
   var fl2=PURSES.map(function(p){var v=sm.b[p.id];return {p:p,v:v,pc:pos>0&&v>0?Math.round(v/pos*100):0};});
   var crn='<svg class="fc" viewBox="0 0 30 30" aria-hidden="true"><path d="M2 28C2 12 12 2 28 2" fill="none" stroke="#C9A85E" stroke-width="1.2"/><path d="M2 20C2 10 10 2 20 2" fill="none" stroke="#C9A85E" stroke-width=".8" stroke-opacity=".7"/><circle cx="6" cy="6" r="1.8" fill="#C9A85E"/><path d="M11 6.2h.01M6.2 11h.01" stroke="#C9A85E" stroke-width="2" stroke-linecap="round"/></svg>';
-  h+='<section class="page fortune"><i class="c1">'+crn+'</i><i class="c2">'+crn+'</i><i class="c3">'+crn+'</i><i class="c4">'+crn+'</i><div class="fglow"></div>'+macTower()+'<div class="fcap">Fortune in hand</div><div class="fdiv" aria-hidden="true"><i></i><svg viewBox="0 0 24 24"><use href="#bloom"/></svg><i></i></div><div class="num total'+(total<0?' neg':'')+(hid?' hid':'')+'">'+(hid?'<span class="cur">&#8369;</span>&bull;&bull;&bull;&bull;&bull;&bull;':money(total))+'</div><div class="pg-sub">across four purses, as of '+shortDate(t)+'</div>'+(carry&&!hid?'<div class="pg-sub carry">'+money(carry)+' carried in from '+monthName(prevKey(mk)).split(' ')[0]+'</div>':'');
+  h+='<section class="page fortune"><i class="c1">'+crn+'</i><i class="c2">'+crn+'</i><i class="c3">'+crn+'</i><i class="c4">'+crn+'</i><div class="fglow"></div>'+macTower()+'<div class="fcap">Fortune in hand</div><div class="fdiv" aria-hidden="true"><i></i><svg viewBox="0 0 24 24"><use href="#bloom"/></svg><i></i></div><div class="num total'+(total<0?' neg':'')+(hid?' hid':'')+'">'+(hid?'<span class="cur">&#8369;</span>&bull;&bull;&bull;&bull;&bull;&bull;':money(total))+'</div><div class="pg-sub">across your purses, as of '+shortDate(t)+'</div>'+(carry&&!hid?'<div class="pg-sub carry">'+money(carry)+' carried in from '+monthName(prevKey(mk)).split(' ')[0]+'</div>':'');
   h+='<div class="ribbon" aria-hidden="true">'+PURSES.map(function(p){var v=sm.b[p.id];return v>0&&pos>0?'<i style="background:'+p.color+';width:'+(v/pos*100)+'%"></i>':'';}).join('')+'</div>';
   h+='<div class="fleg">'+fl2.map(function(x){return '<span>'+med(x.p.mono,x.p.color,'xs')+'<b>'+x.pc+'%</b></span>';}).join('')+'</div></section>';
   h+='<section class="page"><div class="cap" style="margin:0">The account of the purses <span style="letter-spacing:.08em;text-transform:none;font-style:italic">· '+monthName(mk)+'</span></div>';
@@ -1199,7 +1342,7 @@ function wanderHTML(){
 }
 function vLedger(){
   var cls0=[];allEntries().forEach(function(e){if((e.type==='receivable'||e.type==='payable')&&e.status==='done'&&e.settleDate&&e.settleDate.slice(0,7)===lm)cls0.push(Object.assign({},e,{date:e.settleDate,origDate:e.date,_closed:1}));});
-  var arr=sortEntries((S.months[lm]||[]).concat(cls0));var smo=summary(lm),smL=PURSES.reduce(function(s2,p){return s2+(smo.op[p.id]||0);},0);
+  var arr=sortEntries((S.months[lm]||[]).filter(notCtx).concat(cls0));var smo=summary(lm),smL=PURSES.reduce(function(s2,p){return s2+(smo.op[p.id]||0);},0);
   var fl=[['all','All'],['income','Arrived'],['expense','Departed'],['transfer','Carried'],['receivable','Lent Letters'],['payable','Debts of Honour'],['card','Credit']];
   var sh=arr.filter(function(e){
     if(lf!=='all'&&(e.type==='settle'?(e.dir==='in'?'income':'expense'):e.type)!==lf)return false;
@@ -1326,7 +1469,7 @@ function settleHandler(key,editId){
   var se={id:old?old.id:rid('s'),ts:old?old.ts:Date.now(),date:date,type:'settle',who:A.name,key:key,dir:dir,amount:Math.round(amt*100)/100,purse:purse,cat:amt>0?cat:'',note:fv('f-note').trim(),offset:off,alloc:alloc};
   var ks=oks.slice();nks.forEach(function(k){if(ks.indexOf(k)<0)ks.push(k);});alloc.forEach(function(a){var f=findEntry(a.id);if(f&&ks.indexOf(f.k)<0)ks.push(f.k);});
   var mk=date.slice(0,7);(S.months[mk]=S.months[mk]||[]).push(se);if(ks.indexOf(mk)<0)ks.push(mk);persist(ks);DUEC=null;
-  closeSheet();toast(old?'Amended, and the letters tidied again.':'Recorded, and the letters tidied for you.');burst();if(!old)duesTab='accounts';render();}
+  closeSheet();toast(old?'Amended, and the letters tidied again.':'Recorded, and the letters tidied for you.');burst();if(!old)duesTab='accounts';render();if(amt>0)receiptSheet(se.id);}
 function wipeSheet(key){var A=acctInfo(key),net=Math.round((A.lentSum-A.owedSum)*100)/100,nm=esc(A.name),off=Math.min(A.lentSum,A.owedSum);
   var h='<h3>Wipe the slate with '+nm+'</h3><p class="hint">'+(A.owedSum<=0?nm+' owes you '+money(A.lentSum)+'. Wiping the slate closes every letter with a single receipt of the full sum.':A.lentSum<=0?'You owe '+nm+' '+money(A.owedSum)+'. Wiping the slate closes every letter with a single payment of the full sum.':nm+' owes you '+money(A.lentSum)+', and you owe '+nm+' '+money(A.owedSum)+'. '+(net===0?'The two cancel exactly, so no coin need change hands.':'Cancelling '+money(off)+' on each side leaves '+(net>0?nm+' to pay you ':'you to pay '+nm+' ')+'<b>'+money(Math.abs(net))+'</b>.')+' Every letter between you is then closed.')+'</p>';
   if(net!==0)h+='<div class="field"><span class="l">'+(net>0?'Received into':'Paid from')+'</span>'+purseChips('purse',PURSES[0].id)+'</div>';
@@ -1340,7 +1483,7 @@ function wipeHandler(key){var A=acctInfo(key),net=Math.round((A.lentSum-A.owedSu
   var se={id:rid('s'),ts:Date.now(),date:date,type:'settle',who:A.name,key:key,dir:dir,amount:amt,purse:amt>0?purse:'',cat:amt>0?cat:'',note:fv('f-note').trim()||'Slate wiped clean',offset:off,alloc:alloc};
   var ks=[];alloc.forEach(function(a){var f=findEntry(a.id);if(f&&ks.indexOf(f.k)<0)ks.push(f.k);});
   var mk=date.slice(0,7);(S.months[mk]=S.months[mk]||[]).push(se);if(ks.indexOf(mk)<0)ks.push(mk);persist(ks);DUEC=null;
-  closeSheet();toast('The slate is wiped clean.');burst();duesTab='accounts';render();}
+  closeSheet();toast('The slate is wiped clean.');burst();duesTab='accounts';render();if(amt>0)receiptSheet(se.id);}
 function duesTable(all,r){
   var rows=all.slice().sort(function(a,b){var ao=a.status==='open'?0:1,bo=b.status==='open'?0:1;return ao-bo||(a.due||'9999').localeCompare(b.due||'9999')||a.date.localeCompare(b.date);});
   if(!rows.length)return emptyHTML(r?'No one owes you a farthing. How peaceful.':'Every debt is settled. How peaceful.','<button class="btn gold" data-act="newEntry" data-v="'+(r?'receivable':'payable')+'">'+(r?'Write a lending':'Note a debt')+'</button>');
@@ -1366,8 +1509,8 @@ function vCards(){
   return h;
 }
 function vDesk(){
-  var T=[['plan','The planning salon','Arrange the month before it is danced.'],['calc','The reckoning table','Work out a sum, then enter it in the ledger.'],['trail','The fortune’s trail','Watch your fortune grow, month by month.'],['report','The chronicle','A month or a year of letters, to print.'],['allow','The allowances','Each category kept within its means.'],['wish','The wish chest','Dreams, saved coin by coin.'],['letter','The monthly letter','A word from your ledger.'],['seasons','The seasons','Dress the ballroom for any time of year.'],['recur','Standing engagements','Daily, weekly, monthly and yearly.'],['book','Book of Etiquette','How every page is meant to be danced.'],['keep','The keepsake chest','Backup, export and restore.']];
-  var G={seasons:'<path d="M12 3v18M4.6 7.5l14.8 9M19.4 7.5L4.6 16.5"/><path d="M9.6 4.8L12 7l2.4-2.2M9.6 19.2L12 17l2.4 2.2"/><circle cx="12" cy="12" r="1.6"/>',trail:'<path d="M3 18l5-6 4 3 5-8 4 4"/><path d="M3 21h18"/><circle cx="20" cy="11" r="1.2"/>',report:'<rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M8.5 8h7M8.5 12h7M8.5 16h4"/>',plan:'<rect x="4" y="5" width="16" height="15" rx="3"/><path d="M4 10h16M9 3v4M15 3v4M8 14h3M13 14h3M8 17h3"/>',calc:'<rect x="5" y="3" width="14" height="18" rx="3"/><path d="M8 7.5h8M8 12h.01M12 12h.01M16 12h.01M8 16h.01M12 16h.01M16 16h.01"/>',allow:'<path d="M4 17a8 8 0 0 1 16 0"/><path d="M12 17l4-5"/><path d="M6 17h.01M18 17h.01M12 9h.01"/>',wish:'<path d="M12 3l2.2 5 5.4.5-4.1 3.6 1.2 5.3L12 14.6 7.3 17.4l1.2-5.3L4.4 8.5 9.8 8z"/>',letter:'<rect x="3.4" y="6" width="17.2" height="12" rx="2.4"/><path d="M3.8 6.8L12 13l8.2-6.2"/>',recur:'<path d="M17 4l3 3-3 3M4 11V9a2 2 0 0 1 2-2h14M7 20l-3-3 3-3M20 13v2a2 2 0 0 1-2 2H4"/>',book:ICONS.ledger,keep:'<path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/>'};
+  var T=[['cards','Letters of credit','Charged with delight, settled with grace.'],['cardcase','The card case','Cards topped up from your purses, each with its own ledger.'],['plan','The planning salon','Arrange the month before it is danced.'],['calc','The reckoning table','Work out a sum, then enter it in the ledger.'],['trail','The fortune’s trail','Watch your fortune grow, month by month.'],['report','The chronicle','A month or a year of letters, to print.'],['allow','The allowances','Each category kept within its means.'],['wish','The wish chest','Dreams, saved coin by coin.'],['letter','The monthly letter','A word from your ledger.'],['seasons','The seasons','Dress the ballroom for any time of year.'],['recur','Standing engagements','Daily, weekly, monthly and yearly.'],['book','Book of Etiquette','How every page is meant to be danced.'],['keep','The keepsake chest','Backup, export and restore.']];
+  var G={cards:ICONS.card,cardcase:'<rect x="3" y="6" width="14" height="10" rx="2"/><rect x="7" y="9" width="14" height="10" rx="2"/><path d="M7 13h14"/>',seasons:'<path d="M12 3v18M4.6 7.5l14.8 9M19.4 7.5L4.6 16.5"/><path d="M9.6 4.8L12 7l2.4-2.2M9.6 19.2L12 17l2.4 2.2"/><circle cx="12" cy="12" r="1.6"/>',trail:'<path d="M3 18l5-6 4 3 5-8 4 4"/><path d="M3 21h18"/><circle cx="20" cy="11" r="1.2"/>',report:'<rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M8.5 8h7M8.5 12h7M8.5 16h4"/>',plan:'<rect x="4" y="5" width="16" height="15" rx="3"/><path d="M4 10h16M9 3v4M15 3v4M8 14h3M13 14h3M8 17h3"/>',calc:'<rect x="5" y="3" width="14" height="18" rx="3"/><path d="M8 7.5h8M8 12h.01M12 12h.01M16 12h.01M8 16h.01M12 16h.01M16 16h.01"/>',allow:'<path d="M4 17a8 8 0 0 1 16 0"/><path d="M12 17l4-5"/><path d="M6 17h.01M18 17h.01M12 9h.01"/>',wish:'<path d="M12 3l2.2 5 5.4.5-4.1 3.6 1.2 5.3L12 14.6 7.3 17.4l1.2-5.3L4.4 8.5 9.8 8z"/>',letter:'<rect x="3.4" y="6" width="17.2" height="12" rx="2.4"/><path d="M3.8 6.8L12 13l8.2-6.2"/>',recur:'<path d="M17 4l3 3-3 3M4 11V9a2 2 0 0 1 2-2h14M7 20l-3-3 3-3M20 13v2a2 2 0 0 1-2 2H4"/>',book:ICONS.ledger,keep:'<path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/>'};
   var sv=function(p){return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">'+p+'</svg>';};
   return '<div class="tiles">'+T.map(function(x){return '<button class="page tile" data-act="'+(x[0]==='seasons'?'seasons':'go')+'" data-v="'+x[0]+'">'+sv(G[x[0]])+'<b>'+x[1]+'</b><span>'+x[2]+'</span></button>';}).join('')+'<button class="page tile" data-act="opening">'+sv('<path d="M7 9h10l2 10a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1z"/><path d="M9 9c0-3 1-5 3-5s3 2 3 5"/>')+'<b>Tending the purses</b><span>Set what each one holds.</span></button></div>'+orn();
 }
@@ -1380,23 +1523,24 @@ function vCalc(){
 }
 function vRecur(){
   var R=S.config.recurring,fq={daily:'Every day',weekly:'Every week',monthly:'Every month',yearly:'Every year'};
-  return page(recurBanner()+(R.length?'<div class="lines">'+R.map(function(r){return '<div class="line t-payable"><button class="ln" style="grid-template-columns:minmax(0,1fr) auto" data-act="editRecur" data-id="'+r.id+'"><span class="desc"><b>'+esc(r.name)+'</b><i>'+fq[r.freq]+' · next '+shortDate(r.next||r.start)+(r.autopay?' · '+pName(r.purse)+' · paid automatically':' · reminder')+'</i></span><span class="amt"><span class="num">'+money(r.amount)+'</span></span></button></div>';}).join('')+'</div>':emptyHTML('No recurring bills yet.'))+'<div class="btnrow"><button class="btn gold" data-act="newRecur">Add a standing engagement</button></div>');
+  return page(recurBanner()+(R.length?billsHTML():'')+(R.length?'<div class="lines">'+R.map(function(r){return '<div class="line t-payable"><button class="ln" style="grid-template-columns:minmax(0,1fr) auto" data-act="editRecur" data-id="'+r.id+'"><span class="desc"><b>'+esc(r.name)+'</b><i>'+fq[r.freq]+' · next '+shortDate(r.next||r.start)+(r.autopay?' · '+pName(r.purse)+' · paid automatically':(r.varies?' · reminder · varies':' · reminder'))+'</i></span><span class="amt"><span class="num">'+money(r.amount)+'</span></span></button></div>';}).join('')+'</div>':emptyHTML('No recurring bills yet.'))+'<div class="btnrow"><button class="btn gold" data-act="newRecur">Add a standing engagement</button></div>');
 }
 function vBook(){
   var SEC=[
    ['Your first steps',[
-    ['What is the Dancing Letters','Your private ledger. It keeps four purses, every coin that arrives or departs, what you have lent and what you owe, and the plans for months to come. Nothing here is shared with anyone.'],
+    ['What is the Dancing Letters','Your private ledger. It keeps your purses, every coin that arrives or departs, what you have lent and what you owe, and the plans for months to come. Nothing here is shared with anyone.'],
     ['Your first three steps','First, tell each purse how much it holds today. On a fresh page, choose Fill my purses. Later, you can return through the Desk to Tending the purses. Second, touch the wax seal in the middle of the bottom bar, and write your first letter. Third, visit the Ballroom to watch your fortune in hand.'],
     ['Where your pages live','Each device keeps its own pages. Nothing is uploaded anywhere, so Save a backup often in the Keepsake Chest.']]],
    ['Moving through the house',[
-    ['The bottom bar','Five doors: the Ballroom, the Ledger, the wax seal Pen, Letters, and Credit. The wax seal in the centre is always the quickest way to write a new letter.'],
+    ['The bottom bar','Five doors: the Ballroom, the Ledger, the wax seal Pen, Letters, and the Desk. The wax seal in the centre is always the quickest way to write a new letter.'],
     ['The Ballroom','Your first page. It shows your fortune in hand, each purse with what it holds, the dance card of duties for this week, soft whispers, and what the coming month asks of you.'],
+    ['The purses and their names','Each purse wears the name of a real Regency keepsake. The Estate Vault (your BPI) is the great house strong-box where the deeds and the steady wealth were kept. The Courier\u2019s Purse (your GCash) belongs to the courier, who carried messages and quick payments between houses. The Silken Reticule (your Maya) is the small evening bag a lady took to a ball, holding only what she needed. The Chatelaine Pouch (your MariBank) hangs from the chain a lady wore at her waist, with her keys and her little treasures. The Dowry Casket (your GoTyme) is the jewel box where a lady kept her own savings, set aside for the future. The Pin-Money Purse (coin in hand) is the small allowance a lady was given for her own little expenses, and so it holds your cash. Each wears its own colour and little picture, so you can know it at a glance. To rename one, ask, and every page will follow.'],
     ['The Ledger','Every letter of the month, day by day. Earlier and Later turn the pages between months.'],
     ['Letters','Your Lent Letters and Debts of Honour, in two tabs, with what is awaiting return or payment. Each names the person who is to pay you or whom you must pay. Touch Table above the list to see every letter in neat columns, with a total and a tally for each person.'],
     ['Finding one person','Above the Letters list, touch a name to see only what that person owes you, or what you owe them. Touch Everyone to return to the whole page. The sum above the list follows the name you chose.'],
     ['Colours of the ledger','Every letter keeps a plain page, with a soft pink and gold date. Ordinary letters carry a small bar of their category colour along the left edge. Lent Letters are washed in lavender and Debts of Honour in apricot. Missing Coins are washed in a soft red, and Blessing Coins in a soft yellow, with their words set in a deeper shade; no other category uses these two, so they cannot be mistaken.'],
-    ['Credit','Your letters of credit, their purchases, and when each falls due.'],
-    ['The Desk','The feather button at the top right opens the Writing Desk, with every other tool in a tile of its own.'],
+    ['Letters of credit','Open the Desk and touch Letters of credit. It keeps your credit letters, their purchases, and when each falls due.'],['The card case','Open the Desk and touch The card case. Each card you top up from a purse has a ledger of its own. A top-up is written in the main ledger too, since the coin leaves a purse. What you spend with the card stays in its own ledger and never touches your purses.'],
+    ['The Desk','The last door in the bottom bar opens the Writing Desk, with every other tool in a tile of its own.'],
     ['The seasons','Open the Writing Desk and touch The seasons. By default the ballroom dresses itself for the season of the month: blossom and macarons in spring, Wedgwood blue and champagne in summer, russet leaves and tartlets in autumn, snow and cream puffs in winter. Or choose any season you like, and it stays until you change it back.'],
     ['Day and night','The sun or moon at the top left changes between the daylit ballroom and the midnight ball. Its picture always shows the mode you are in now.']]],
    ['Terms of the ton',[
@@ -1645,20 +1789,20 @@ function vKeep(){
   h+='<label class="page tile" style="min-height:0;cursor:pointer"><b>Restore a backup</b><span>Choose a saved backup file.</span><input type="file" id="restoreFile" accept=".json,application/json" style="position:absolute;opacity:0;width:1px;height:1px"></label>';
   return h;
 }
-var TITLES={ledger:['The Ledger','Every coin that has taken the floor.'],dues:['Letters of Account','Lent Letters, and coin owed.'],cards:['Letters of Credit','Charged with delight, settled with grace.'],desk:['The Writing Desk','Quills, sums and keepsakes.'],calc:['The Reckoning Table','Sums worked gently, then entered in the ledger.'],recur:['Standing Engagements','Duties that return as faithfully as the waltz.'],book:['Book of Etiquette','How every page is meant to be danced.'],trail:['The Fortune’s Trail','Your fortune in hand, month by month.'],report:['The Chronicle','A month or a year of letters, ready to print.'],year:['The Year Ahead','Each coming month, side by side.'],plan:['The Planning Salon','Where the month is arranged before it is danced.'],allow:['The Allowances','Every category kept within its means.'],wish:['The Wish Chest','Dreams, saved one coin at a time.'],letter:['The Monthly Letter','A word from your ledger, at the turning of the month.'],keep:['The Keepsake Chest','Your pages, safely kept.']};
-var SUBV={trail:1,report:1,year:1,plan:1,calc:1,recur:1,book:1,keep:1,allow:1,wish:1,letter:1};
+var TITLES={ledger:['The Ledger','Every coin that has taken the floor.'],dues:['Letters of Account','Lent Letters, and coin owed.'],cards:['Letters of Credit','Charged with delight, settled with grace.'],cardcase:['The Card Case','Cards topped up from your purses.'],cardledger:['The Card Ledger','Its own ledger, apart from your purses.'],desk:['The Writing Desk','Quills, sums and keepsakes.'],calc:['The Reckoning Table','Sums worked gently, then entered in the ledger.'],recur:['Standing Engagements','Duties that return as faithfully as the waltz.'],book:['Book of Etiquette','How every page is meant to be danced.'],trail:['The Fortune’s Trail','Your fortune in hand, month by month.'],report:['The Chronicle','A month or a year of letters, ready to print.'],year:['The Year Ahead','Each coming month, side by side.'],plan:['The Planning Salon','Where the month is arranged before it is danced.'],allow:['The Allowances','Every category kept within its means.'],wish:['The Wish Chest','Dreams, saved one coin at a time.'],letter:['The Monthly Letter','A word from your ledger, at the turning of the month.'],keep:['The Keepsake Chest','Your pages, safely kept.']};
+var SUBV={cards:1,cardcase:1,cardledger:1,trail:1,report:1,year:1,plan:1,calc:1,recur:1,book:1,keep:1,allow:1,wish:1,letter:1};
 function curTheme(){var a=document.documentElement.getAttribute('data-theme');if(a)return a;try{return 'light';}catch(e){return 'light';}}
 function render(){
   if(!loaded)return;DUEC=null;if(seasonStale()){applySeason();buildFx();}
   var hd=$('#hdr'),m=$('#main'),dark=curTheme()==='dark';
   var tb='<button class="hbtn l round" data-act="theme" aria-label="'+(dark?'Switch to the daylit ballroom':'Switch to the midnight ball')+'">'+ico(dark?'moon':'sun')+'</button><button class="hbtn l round m2" data-act="toggleFortune" aria-label="'+(HIDE?'Show every sum':'Veil every sum')+'" aria-pressed="'+(HIDE?'true':'false')+'">'+maskIco(HIDE)+'</button>';
-  var deskB=view==='desk'?'':'<button class="hbtn r" data-act="go" data-v="desk">'+ico('desk')+'Desk</button>';
+  var deskB='';
   var base='<div class="chglow"></div>'+(view==='home'?sdeco():'')+pearls()+tb+deskB;
   if(view==='home'){var hr=new Date().getHours();hd.className='top';hd.innerHTML=base+'<div class="script">The Dancing Letters</div><p class="sub">'+(hr<12?'Good morning':hr<18?'Good afternoon':'Good evening')+', dear heart.</p><div class="datecap">'+longDate(today())+'</div>';}
   else{var T=TITLES[view];hd.className='top small';hd.innerHTML=base+'<h1 class="sec">'+T[0]+'</h1><p class="sub">'+T[1]+'</p>';}
-  var fn={home:vHome,ledger:vLedger,dues:vDues,cards:vCards,desk:vDesk,year:vYear,trail:vTrail,report:vReport,plan:vPlan,calc:vCalc,recur:vRecur,book:vBook,keep:vKeep,allow:vAllow,wish:vWish,letter:vLetter}[view];
-  var st=window.scrollY;m.innerHTML=(SUBV[view]?(view==='year'?'<button class="back" data-act="go" data-v="plan">&lsaquo; The Planning Salon</button>':'<button class="back" data-act="go" data-v="desk">&lsaquo; The Writing Desk</button>'):'')+fn();
-  var tabs=[['home','Ballroom','home'],['ledger','Ledger','ledger'],null,['dues','Letters','dues'],['cards','Credit','card']];
+  var fn={home:vHome,ledger:vLedger,dues:vDues,cards:vCards,cardcase:vCardCase,cardledger:vCardLedger,desk:vDesk,year:vYear,trail:vTrail,report:vReport,plan:vPlan,calc:vCalc,recur:vRecur,book:vBook,keep:vKeep,allow:vAllow,wish:vWish,letter:vLetter}[view];
+  var st=window.scrollY;m.innerHTML=(SUBV[view]?(view==='cardledger'?'<button class="back" data-act="go" data-v="cardcase">&lsaquo; The Card Case</button>':view==='year'?'<button class="back" data-act="go" data-v="plan">&lsaquo; The Planning Salon</button>':'<button class="back" data-act="go" data-v="desk">&lsaquo; The Writing Desk</button>'):'')+fn();
+  var tabs=[['home','Ballroom','home'],['ledger','Ledger','ledger'],null,['dues','Letters','dues'],['desk','Desk','desk']];
   var cur=SUBV[view]?'desk':view;
   $('#tabin').innerHTML=tabs.map(function(t){return t?'<button class="tab" data-act="go" data-v="'+t[0]+'"'+(cur===t[0]?' aria-current="page"':'')+'>'+ico(t[2])+'<span>'+t[1]+'</span></button>':'<span></span>';}).join('');
   var rf=$('#restoreFile');if(rf)rf.addEventListener('change',onRestore);
@@ -1743,10 +1887,10 @@ function detailSheet(id){
   if(t==='settle'){var si=e.dir==='in',sr=[['Kind',e.amount>0?(si?'Received from '+esc(e.who):'Paid to '+esc(e.who)):'Tallied with '+esc(e.who)],['Dated',longDate(e.date)]];
     if(e.amount>0)sr.push([si?'Into':'From',pName(e.purse)]);if(e.cat)sr.push(['Concerning',esc(e.cat)]);
     if(e.offset>0)sr.push(['Tallied',money(e.offset)+' lent and owed cancelled']);sr.push(['Letters touched',String((e.alloc||[]).length)]);if(e.note)sr.push(['A line or two',esc(e.note)]);
-    var sh='<h3>'+esc(e.note||'A settlement')+'</h3><div class="num" style="text-align:center;font-size:2.8rem;margin:2px 0 8px">'+money(e.amount)+'</div>'+sr.map(function(r){return '<div class="kv"><span>'+r[0]+'</span><span>'+r[1]+'</span></div>';}).join('')+'<p class="hint">Withdrawing it returns the money to its place and reopens the letters it closed.</p><div class="btnrow"><button class="btn soft" data-act="amendSettle" data-id="'+id+'">Amend</button><button class="btn danger" data-act="del" data-id="'+id+'">Withdraw the settlement</button></div>';
+    var sh='<h3>'+esc(e.note||'A settlement')+'</h3><div class="num" style="text-align:center;font-size:2.8rem;margin:2px 0 8px">'+money(e.amount)+'</div>'+sr.map(function(r){return '<div class="kv"><span>'+r[0]+'</span><span>'+r[1]+'</span></div>';}).join('')+'<p class="hint">Withdrawing it returns the money to its place and reopens the letters it closed.</p><div class="btnrow">'+(e.amount>0?'<button class="btn soft" data-act="receipt" data-id="'+id+'">Receipt</button>':'')+'<button class="btn soft" data-act="amendSettle" data-id="'+id+'">Amend</button><button class="btn danger" data-act="del" data-id="'+id+'">Withdraw the settlement</button></div>';
     openSheet(sh);return;}
   var rows=[['Kind',typeLabel(t)],['Dated',longDate(e.date)]];
-  if(t==='transfer')rows.push(['Carried',pName(e.purse)+' to '+pName(e.to)]);
+  if(t==='transfer')rows.push([e.toPc?'Topped up':(e.fromPc?'Withdrawn':'Carried'),fromName(e)+' to '+toName(e)]);
   else if(t==='card'){rows.push(['Credit letter',esc(e.cardName||'')],['Due date',longDate(e.due)]);if(e.status==='posted')rows.push(['Paid from',pName(e.settlePurse||e.purse)+' on '+shortDate(e.settleDate||e.due)],['Concerning',esc(e.cat||'')]);else rows.push(['To be paid from',pName(e.purse)]);}
   else if(e.purse||(t!=='receivable'&&t!=='payable'))rows.push([t==='income'?'Into':'Purse',pName(e.purse)]);
   if((t==='receivable'||t==='payable')&&e.who)rows.push([t==='receivable'?'Owed by':'Owed to',esc(e.who)]);
@@ -1762,6 +1906,7 @@ function detailSheet(id){
   if(t==='receivable'||t==='payable'){h+=e.status==='open'?'<button class="btn gold" data-act="settle" data-id="'+id+'">'+(t==='receivable'?'Received with thanks':'Paid with grace')+'</button>':(e.viaSettle?(function(){var ss=allEntries().filter(function(x){return x.type==='settle'&&(x.alloc||[]).some(function(a2){return a2.id===id;});})[0];return ss?'<button class="btn soft" data-act="open" data-id="'+ss.id+'">See its settlement</button>':'';})():'<button class="btn soft" data-act="unsettle" data-id="'+id+'">Not yet '+(t==='receivable'?'received':'paid')+'</button>');}
   if(t==='card')h+=e.status!=='posted'?'<button class="btn gold" data-act="payCard" data-id="'+id+'">Pay now</button>':'<button class="btn soft" data-act="unpayCard" data-id="'+id+'">Not yet paid</button>';
   if(t==='receivable'||t==='payable'){h+='<button class="btn soft" data-act="acct" data-v="'+esc(personOf(e).toLowerCase())+'">Account with '+esc(personOf(e))+'</button>';}
+  if((t==='receivable'||t==='payable')&&e.status==='done')h+='<button class="btn soft" data-act="receipt" data-id="'+id+'">Receipt</button>';
   if(t!=='card'||e.status!=='posted')h+='<button class="btn soft" data-act="editEntry" data-id="'+id+'">Amend</button>';
   h+='<button class="btn danger" data-act="del" data-id="'+id+'">Withdraw the letter</button></div>';
   openSheet(h);
@@ -1804,22 +1949,24 @@ function recurDue(){var t=today();return S.config.recurring.filter(function(r){v
 function recurBanner(){
   var L=recurDue(),t=today();if(!L.length)return '';
   return '<section class="page duties recurban"><div class="dtitle">'+(L.length===1?'A standing engagement awaits':L.length+' standing engagements await')+' your hand</div><div class="cap" style="margin:0 0 4px">To be paid separately, when you are ready</div>'+L.map(function(r){var n=r.next||r.start,dd=daysBetween(t,n),when=dd<0?'was due '+shortDate(n)+', '+(-dd)+(dd===-1?' day':' days')+' ago':'due today';
-    return '<button class="mini" data-act="payRecur" data-id="'+r.id+'" style="color:var(--gold)"><i class="dt"></i><div class="t">'+esc(r.name)+'<small>'+when+' · touch to pay</small></div><span class="num">'+money(r.amount)+'</span></button>';}).join('')+'</section>';
+    return '<button class="mini" data-act="payRecur" data-id="'+r.id+'" style="color:var(--gold)"><i class="dt"></i><div class="t">'+esc(r.name)+'<small>'+when+' · touch to pay</small></div><span class="num">'+(r.varies?'<small style="font-size:.6em;font-style:italic">about </small>':'')+money(r.amount)+'</span></button>';}).join('')+bellRow()+'</section>';
 }
 function recurPaySheet(id){
   var r=S.config.recurring.filter(function(x){return x.id===id;})[0];if(!r)return;var n=r.next||r.start,cv=r.lastCat&&CATS.some(function(c){return c[0]===r.lastCat;})?r.lastCat:'Dues & Accounts';
-  var h='<h3>Pay '+esc(r.name)+'</h3><p class="hint">Due '+shortDate(n)+'. Choose where the coin comes from and what it concerns, and it will be written into your ledger.</p>';
+  var h='<h3>Pay '+esc(r.name)+'</h3><p class="hint">Due '+shortDate(n)+'. '+(r.varies?'This bill varies, so type this time\'s sum. ':'')+'Choose where the coin comes from and what it concerns, and it will be written into your ledger.</p>';
   h+='<label class="field"><span class="l">The sum</span><input class="in amtin" id="f-amount" inputmode="decimal" autocomplete="off" value="'+esc(r.amount)+'"></label>'+amtKeys('f-amount');
   h+='<div class="field"><span class="l">Paid from</span>'+purseChips('purse',r.lastPurse||r.purse||'bpi')+'</div>';
   h+='<div class="field"><span class="l">Concerning</span><div class="chips" id="catchips" data-name="cat" data-kind="out" data-value="'+esc(cv)+'">'+catInner(CATS,cv)+'</div></div>';
   h+='<div class="two"><label class="field"><span class="l">Dated</span><input class="in" type="date" id="f-date" value="'+today()+'"></label><label class="field"><span class="l">A line or two</span><input class="in" id="f-note" autocomplete="off" maxlength="120" value="'+esc(r.name)+'"></label></div>';
   h+='<div class="btnrow"><button class="btn soft" data-act="skipRecur" data-id="'+id+'">Skip this one</button><button class="btn gold" data-act="doPayRecur" data-id="'+id+'">Mark paid</button></div>';
   openSheet(h);
+  if(r.varies){var vi=document.getElementById('f-amount');if(vi){try{vi.focus();vi.select();}catch(e){}}}
 }
 function recurSheet(id){
   var r=id?S.config.recurring.filter(function(x){return x.id===id;})[0]:null;r=r||{name:'',amount:'',purse:'bpi',freq:'monthly',start:today(),autopay:false};
   var h='<h3>'+(id?'Amend the engagement':'A standing engagement')+'</h3><label class="field"><span class="l">Name</span><input class="in" id="f-name" maxlength="60" value="'+esc(r.name)+'" placeholder="e.g. Rent, Internet"></label>';
   h+='<label class="field"><span class="l">The sum</span><input class="in amtin" id="f-amount" inputmode="decimal" placeholder="0.00" value="'+esc(r.amount)+'"></label>'+amtKeys('f-amount');
+  h+='<div class="field"><span class="l">The sum</span>'+seg('vary',r.varies?'yes':'no',[['no','Always the same'],['yes','Varies each time']])+'<p class="hint">For electricity or water, choose Varies. When you come to pay, the sum is already selected so you can type the new one. (With a reminder only.)</p></div>';
   h+='<div class="field"><span class="l">How often</span>'+seg('freq',r.freq,[['daily','Daily'],['weekly','Weekly'],['monthly','Monthly'],['yearly','Yearly']])+'</div>';
   h+='<label class="field"><span class="l">'+(id?'Next date':'First date')+'</span><input class="in" type="date" id="f-date" value="'+(id?(r.next||r.start):r.start)+'"></label>';
   h+='<div class="field"><span class="l">When it falls due</span>'+seg('auto',r.autopay?'yes':'no',[['no','Remind me to pay'],['yes','Pay automatically']])+'<p class="hint">With a reminder, a banner will ask you to pay it on the day. You choose the purse and the category only then, and nothing is written until you do.</p></div>';
@@ -1902,7 +2049,8 @@ async function offer(name,data){
 function csvCell(v){v=String(v==null?'':v);return /[",\n]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v;}
 function expCsv(){
   var rows=[['date','kind','amount','purse','to','category','note','status','due','settled_on','settled_purse']];
-  sortEntries(allEntries()).forEach(function(e){rows.push([e.date,e.type,e.amount,pName(e.purse),e.to?pName(e.to):'',e.cat||'',e.note||'',e.status||'',e.due||'',e.settleDate||'',e.settlePurse?pName(e.settlePurse):'']);});
+  Object.keys(S.months).sort().forEach(function(k){S.months[k].forEach(function(e){if(e.type==='ctx')rows.push([e.date,'card-'+(e.dir==='in'?'received':'spent'),e.amount,'',pcardName(e.pc),e.cat||'',e.note||'','','','','']);});});
+  sortEntries(allEntries()).forEach(function(e){rows.push([e.date,e.type,e.amount,fromName(e),toName(e),e.cat||'',e.note||'',e.status||'',e.due||'',e.settleDate||'',e.settlePurse?pName(e.settlePurse):'']);});
   offer('dancing-letters-ledger-'+today()+'.csv',rows.map(function(r){return r.map(csvCell).join(',');}).join('\n'));
 }
 function expJson(){offer('dancing-letters-backup-'+today()+'.json',JSON.stringify({app:'gilded-purse',version:1,saved:new Date().toISOString(),config:S.config,months:S.months}));}
@@ -1973,6 +2121,27 @@ function clickMain(ev){
   else if(a==='doWipe'){wipeHandler(v);}
   else if(a==='doAcct'){settleHandler(v,id);}
   else if(a==='amendSettle'){var fz=findEntry(id);if(fz){closeSheet();acctSheet(fz.e.key,fz.e);}}
+  else if(a==='openPc'){pcSel=id;pcm=today().slice(0,7);go('cardledger');}
+  else if(a==='newPc')pcSheet();
+  else if(a==='editPc')pcSheet(id);
+  else if(a==='savePc'){var pn=fv('f-name').trim();if(!pn){toast('Please give the card a name.');return;}var po=fv('f-open').trim()?tryCalc(fv('f-open')):0;if(po===null||isNaN(po)){toast('That opening sum is not quite right.');return;}var plo=fv('f-low').trim()?tryCalc(fv('f-low')):0;if(plo===null||isNaN(plo))plo=0;var pl=fv('f-line').trim(),pc0=id?pcardById(id):null;if(pc0){pc0.name=pn;pc0.line=pl;pc0.opening=po||0;pc0.low=plo||0;}else{var nc={id:rid('pc'),name:pn,line:pl,opening:po||0,low:plo||0};pcards().push(nc);}persist([],true);closeSheet();toast(id?'The card is amended.':'The card is added to your case.');render();}
+  else if(a==='delPc'){if(pcHasEntries(id)){toast('This card still has entries. Withdraw them first.');return;}if(!arm(el,id))return;S.config.pcards=pcards().filter(function(x){return x.id!==id;});persist([],true);closeSheet();view='cardcase';render();}
+  else if(a==='topPc')topSheet(id);
+  else if(a==='doTop'){var ta=tryCalc(fv('f-amount'));if(!ta||ta<=0){toast('Please give a sum.');return;}var tp=gv('purse');if(!tp){toast('Choose the purse it is taken from.');return;}var te={id:el.dataset.eid||rid('tp'),ts:Date.now(),date:fv('f-date')||today(),type:'transfer',purse:tp,toPc:id,amount:ta,note:fv('f-note').trim()};if(el.dataset.eid){var tf=findEntry(el.dataset.eid);if(tf){te.ts=tf.e.ts||te.ts;}replaceEntry(el.dataset.eid,te);}else addEntry(te);var tcd=pcardById(id);if(tcd){tcd.lastAmt=ta;tcd.lastPurse=tp;persist([],true);}closeSheet();toast('The card is topped up.');burst();render();}
+  else if(a==='receipt')receiptSheet(id);
+  else if(a==='rcptImg'){toast('Drawing your receipt...');receiptJpeg(id).then(function(bl){if(bl)return saveImage(bl,'receipt-'+today()+'.jpg');}).catch(function(){toast('The receipt could not be drawn.');});}
+  else if(a==='wdPc')wdSheet(id);
+  else if(a==='doWd'){var wa=tryCalc(fv('f-amount'));if(!wa||wa<=0){toast('Please give a sum.');return;}var wp=gv('purse');if(!wp){toast('Choose the purse it returns to.');return;}var wf=el.dataset.eid?findEntry(el.dataset.eid):null,wbal=pcBal(id)+(wf?wf.e.amount:0);if(wa>wbal+0.001){toast('The card holds only '+money(wbal)+'.');return;}var we={id:el.dataset.eid||rid('wd'),ts:(wf&&wf.e.ts)||Date.now(),date:fv('f-date')||today(),type:'transfer',fromPc:id,to:wp,amount:wa,note:fv('f-note').trim()};if(el.dataset.eid)replaceEntry(el.dataset.eid,we);else addEntry(we);if(we.date.slice(0,7)!==pcm)pcm=we.date.slice(0,7);closeSheet();toast('The coin is home again.');burst();render();}
+  else if(a==='ctxNew')ctxSheet(id,v);
+  else if(a==='doCtx'){var ca=tryCalc(fv('f-amount'));if(!ca||ca<=0){toast('Please give a sum.');return;}var ce={id:el.dataset.eid||rid('cx'),ts:Date.now(),date:fv('f-date')||today(),type:'ctx',pc:id,dir:v,amount:ca,cat:gv('cat')||'',note:fv('f-note').trim()};if(el.dataset.eid){var cf0=findEntry(el.dataset.eid);if(cf0)ce.ts=cf0.e.ts||ce.ts;replaceEntry(el.dataset.eid,ce);}else addEntry(ce);if(ce.date.slice(0,7)!==pcm)pcm=ce.date.slice(0,7);closeSheet();toast('Kept in the card ledger.');render();}
+  else if(a==='openCtx')ctxDetail(id);
+  else if(a==='editCtx'){var cx=findEntry(id);if(cx)ctxSheet(cx.e.pc,cx.e.dir,cx.e);}
+  else if(a==='delCtx'){if(!arm(el,id))return;removeEntry(id);closeSheet();toast('Withdrawn from the card ledger.');render();}
+  else if(a==='pcprev'){pcm=addMonths(pcm+'-01',-1,1).slice(0,7);render();}
+  else if(a==='pcnext'){pcm=addMonths(pcm+'-01',1,1).slice(0,7);render();}
+  else if(a==='bmprev'){bm=addMonths(bm+'-01',-1,1).slice(0,7);render();}
+  else if(a==='bmnext'){bm=addMonths(bm+'-01',1,1).slice(0,7);render();}
+  else if(a==='bell')bellToggle();
   else if(a==='lfold'){lfo=!lfo;render();}
   else if(a==='lcat'){lc=v;render();}
   else if(a==='lclear'){lf='all';lp='all';lc='all';render();}
@@ -1983,11 +2152,11 @@ function clickMain(ev){
   else if(a==='segSel'){var g2=el.parentElement;g2.dataset.value=v;g2.querySelectorAll('button').forEach(function(c){c.classList.remove('on');});el.classList.add('on');if(g2.dataset.name==='auto')show('w-autof',v==='yes');applyType();}
   else if(a==='saveEntry')saveEntry(id);
   else if(a==='open'){if(findEntry(id))detailSheet(id);}
-  else if(a==='editEntry'){var f2=findEntry(id);if(!f2)return;if(f2.e.type==='card')chargeSheet(f2.e);else entrySheet(f2.e);}
+  else if(a==='editEntry'){var f2=findEntry(id);if(!f2)return;if(f2.e.type==='card')chargeSheet(f2.e);else if(f2.e.toPc)topSheet(f2.e.toPc,f2.e);else if(f2.e.fromPc)wdSheet(f2.e.fromPc,f2.e);else entrySheet(f2.e);}
   else if(a==='settle')settleSheet(id);
   else if(a==='doSettle'){var f3=findEntry(id);if(!f3)return;var le=f3.e,lamt=openOf(le),lpu=gv('purse'),ldt=fv('f-date')||today(),lct=gv('cat');
     var lal=allocTo([le],lamt,lpu,ldt,lct);if(lct)le.cat=lct;var lnm=personOf(le),lse={id:rid('s'),ts:Date.now(),date:ldt,type:'settle',who:lnm,key:lnm.toLowerCase(),dir:le.type==='receivable'?'in':'out',amount:lamt,purse:lpu,cat:lct,note:'',offset:0,alloc:lal};
-    var lmk=ldt.slice(0,7);(S.months[lmk]=S.months[lmk]||[]).push(lse);persist([f3.k,lmk]);DUEC=null;closeSheet();toast(le.type==='receivable'?'Returned to you, with a curtsy.':'Settled, and not a whisper of scandal.');burst();render();}
+    var lmk=ldt.slice(0,7);(S.months[lmk]=S.months[lmk]||[]).push(lse);persist([f3.k,lmk]);DUEC=null;closeSheet();toast(le.type==='receivable'?'Returned to you, with a curtsy.':'Settled, and not a whisper of scandal.');burst();render();receiptSheet(lse.id);}
   else if(a==='payCard'){if(findEntry(id))paySheet(id);}
   else if(a==='doPayCard'){var fc=findEntry(id);if(!fc)return;var pdt=fv('f-date')||today(),pcat=gv('cat')||'Dues & Accounts',ppu=gv('purse')||fc.e.purse;
     replaceEntry(id,Object.assign({},fc.e,{status:'posted',settlePurse:ppu,settleDate:pdt,cat:pcat}));
@@ -2012,11 +2181,11 @@ function clickMain(ev){
   else if(a==='payRecur'){recurPaySheet(id);}
   else if(a==='skipRecur'){var rk=S.config.recurring.filter(function(x){return x.id===id;})[0];if(rk){if(!arm(el,id))return;rk.next=advance(rk,rk.next||rk.start);persist([],true);closeSheet();toast('Skipped. It will return on its next date.');render();}}
   else if(a==='doPayRecur'){var rp=S.config.recurring.filter(function(x){return x.id===id;})[0];if(rp){var am3=tryCalc(fv('f-amount'));if(!am3||am3<=0){toast('Please give a sum.');return;}var pu3=gv('purse');if(!pu3){toast('Choose the purse it is paid from.');return;}var dt3=fv('f-date')||today(),due3=rp.next||rp.start,ids3={};allEntries().forEach(function(e){ids3[e.id]=1;});var nid3='rc-'+rp.id+'-'+due3;if(ids3[nid3])nid3+='-'+Date.now().toString(36);
-    var mk3=dt3.slice(0,7);(S.months[mk3]=S.months[mk3]||[]).push({id:nid3,ts:Date.now(),date:dt3,type:'expense',amount:am3,purse:pu3,cat:gv('cat')||'Dues & Accounts',note:fv('f-note').trim()||rp.name,auto:1});rp.lastPurse=pu3;rp.lastCat=gv('cat')||'Dues & Accounts';rp.next=advance(rp,due3);persist([mk3],true);closeSheet();toast('Paid, and written into the ledger.');burst();render();}}
+    var mk3=dt3.slice(0,7);(S.months[mk3]=S.months[mk3]||[]).push({id:nid3,ts:Date.now(),date:dt3,type:'expense',amount:am3,purse:pu3,cat:gv('cat')||'Dues & Accounts',note:fv('f-note').trim()||rp.name,auto:1});if(rp.varies)rp.amount=am3;rp.lastPurse=pu3;rp.lastCat=gv('cat')||'Dues & Accounts';rp.next=advance(rp,due3);persist([mk3],true);closeSheet();toast('Paid, and written into the ledger.');burst();render();}}
   else if(a==='newRecur')recurSheet();
   else if(a==='editRecur')recurSheet(id);
   else if(a==='saveRecur'){var nm2=fv('f-name').trim(),am2=tryCalc(fv('f-amount'));if(!nm2||!am2||am2<=0){toast('Please give a name and a sum.');return;}var dt=fv('f-date')||today(),R=S.config.recurring,r=id?R.filter(function(x){return x.id===id;})[0]:null;
-    var o={name:nm2,amount:am2,freq:gv('freq'),autopay:gv('auto')==='yes'};if(o.autopay){o.purse=gv('purse')||'bpi';o.cat=gv('cat')||'Dues & Accounts';}else if(!r)o.purse='bpi';
+    var o={name:nm2,amount:am2,freq:gv('freq'),autopay:gv('auto')==='yes'};o.varies=!o.autopay&&gv('vary')==='yes';if(o.autopay){o.purse=gv('purse')||'bpi';o.cat=gv('cat')||'Dues & Accounts';}else if(!r)o.purse='bpi';
     if(r){Object.assign(r,o);r.next=dt;r.day=pd(dt).getDate();}else R.push(Object.assign({id:rid('r'),start:dt,next:dt,day:pd(dt).getDate()},o));
     persist([],true);closeSheet();toast('The bill will return on schedule.');processAuto();}
   else if(a==='delRecur'){if(!arm(el,id))return;S.config.recurring=S.config.recurring.filter(function(x){return x.id!==id;});persist([],true);closeSheet();render();}
@@ -2207,7 +2376,7 @@ function rpLetters(arr){
 function rpFigures(mode,key){
   var months=mode==='month'?[key]:[1,2,3,4,5,6,7,8,9,10,11,12].map(function(m){return key+'-'+('0'+m).slice(-2);});
   var arr=[],rec=0,exp=0,ms=months.map(function(k){return {k:k,s:monthStats(k)};}),ecat={};
-  months.forEach(function(k){arr=arr.concat(S.months[k]||[]);});
+  months.forEach(function(k){arr=arr.concat((S.months[k]||[]).filter(notCtx));});
   ms.forEach(function(x){rec+=x.s.inc;exp+=x.s.exp;x.s.cats.forEach(function(c){ecat[c[0]]=(ecat[c[0]]||0)+c[1];});});
   var st=ms[0].s.start,en=ms[ms.length-1].s.end,ecats=Object.keys(ecat).map(function(k){return [k,ecat[k]];}).sort(function(a,b){return b[1]-a[1];});
   return {months:months,arr:arr,ms:ms,rec:rec,exp:exp,st:st,en:en,other:en-st-(rec-exp),ecats:ecats,icats:rpIncCats(arr)};
@@ -2224,12 +2393,13 @@ function coverHTML(key){
 }
 function reportHTML(mode,key,withList){
   var F=rpFigures(mode,key),title=mode==='month'?monthName(key):key;
-  var h='<div class="rp">'+(mode==='year'?coverHTML(key):'')+'<div class="rp-sheet"><div class="rp-h"><div class="rp-b">The Dancing Letters</div><div class="rp-t0">'+title+'</div><div class="rp-p">'+(mode==='month'?'A month of letters':'A year of letters')+'</div>'+rpFlourish()+'</div>';
+  var h='<div class="rp">'+(mode==='year'?coverHTML(key)+cardYearHTML(F.months):'')+'<div class="rp-sheet"><div class="rp-h"><div class="rp-b">The Dancing Letters</div><div class="rp-t0">'+title+'</div><div class="rp-p">'+(mode==='month'?'A month of letters':'A year of letters')+'</div>'+rpFlourish()+'</div>';
   h+='<div class="rp-tiles"><div class="rp-tile fwd"><span>Brought forward</span><b>'+money(F.st)+'</b></div><div class="rp-tile in"><span>Arrived</span><b>'+money(F.rec)+'</b></div><div class="rp-tile out"><span>Departed</span><b>'+money(F.exp)+'</b></div><div class="rp-tile end"><span>Fortune at the close</span><b class="gild">'+money(F.en)+'</b></div></div>';
   if(Math.abs(F.other)>=.005)h+='<p class="rp-note">Lent Letters, debts and carried coin moved '+money(F.other)+' besides.</p>';
   if(mode==='year')h+='<h4>Month by month</h4>'+rpTable(['Month','Brought forward','Arrived','Departed','At the close'],F.ms.map(function(x){return '<tr><td>'+monthName(x.k).split(' ')[0]+'</td><td class="r nw">'+money(x.s.start)+'</td><td class="r nw">'+money(x.s.inc)+'</td><td class="r nw">'+money(x.s.exp)+'</td><td class="r nw">'+money(x.s.end)+'</td></tr>';}));
   var pr=PURSES.map(function(p){var o=summary(F.months[0]).op[p.id],cl=summary(nextKey(F.months[F.months.length-1])).op[p.id],fi=0,fo=0;F.months.forEach(function(k){var s=summary(k);fi+=s.fin[p.id];fo+=s.fout[p.id];});return '<tr><td><i class="rp-dot" style="--c:'+p.color+'"></i>'+esc(p.name)+'</td><td class="r nw">'+money(o)+'</td><td class="r nw">'+money(fi)+'</td><td class="r nw">'+money(fo)+'</td><td class="r nw">'+money(cl)+'</td></tr>';});
-  h+='<h4>The four purses</h4>'+rpTable(['Purse','Opening','Coin in','Coin out','Closing'],pr);
+  h+='<h4>The purses</h4>'+rpTable(['Purse','Opening','Coin in','Coin out','Closing'],pr);
+  h+=cardsReportHTML(F.months);
   h+='<h4>Where it wandered</h4>'+rpCats(F.ecats,F.exp);
   h+='<h4>What arrived</h4>'+rpCats(F.icats,F.rec);
   if(withList)h+='<h4>Every letter</h4>'+rpLetters(F.arr);
@@ -2351,6 +2521,82 @@ function pdfBytes(P){
   var b=new Uint8Array(out.length);for(i=0;i<out.length;i++)b[i]=out.charCodeAt(i)&255;
   return b;
 }
+function pcFigures(months){return pcards().map(function(c){var o=pcSigned(c.id,months[0]),cl=pcSigned(c.id,nextKey(months[months.length-1])),fi=0,fo=0;months.forEach(function(k){(S.months[k]||[]).forEach(function(e){if((e.type==='ctx'&&e.pc===c.id)||(e.type==='transfer'&&(e.toPc===c.id||e.fromPc===c.id))){if(pcIn(e))fi+=e.amount;else fo+=e.amount;}});});return {c:c,o:o,fi:fi,fo:fo,cl:cl};});}
+function pcTotals(R){var t={o:0,fi:0,fo:0,cl:0};R.forEach(function(x){t.o+=x.o;t.fi+=x.fi;t.fo+=x.fo;t.cl+=x.cl;});return t;}
+function cardsReportHTML(months){var R=pcFigures(months);if(!R.length)return '';var t=pcTotals(R);
+  var rows=R.map(function(x){return '<tr><td><i class="rp-dot" style="--c:#B0707E"></i>'+esc(x.c.name)+'</td><td class="r nw">'+money(x.o)+'</td><td class="r nw">'+money(x.fi)+'</td><td class="r nw">'+money(x.fo)+'</td><td class="r nw">'+money(x.cl)+'</td></tr>';});
+  rows.push('<tr><td><b>Held upon all cards</b></td><td class="r nw"><b>'+money(t.o)+'</b></td><td class="r nw"><b>'+money(t.fi)+'</b></td><td class="r nw"><b>'+money(t.fo)+'</b></td><td class="r nw"><b>'+money(t.cl)+'</b></td></tr>');
+  return '<h4>The card case</h4><p class="rp-note" style="margin:0 0 4px">Held upon your cards, apart from the purses. A top-up leaves a purse and arrives here.</p>'+rpTable(['Card','Opening','Arrived','Departed','Closing'],rows);}
+function receiptData(id){var f=findEntry(id);if(!f)return null;var e=f.e,t=e.type,d;
+  if(t==='settle')d={dir:e.dir,who:e.who,amount:e.amount,date:e.date,purse:e.amount>0?e.purse:'',offset:e.offset||0,n:(e.alloc||[]).length,note:e.note||'',key:e.key||String(e.who||'').toLowerCase()};
+  else if((t==='receivable'||t==='payable')&&e.status==='done'){var nm=personOf(e);d={dir:t==='receivable'?'in':'out',who:nm,amount:e.amount,date:e.settleDate||e.date,purse:e.settlePurse||'',offset:0,n:1,note:e.note||'',key:nm.toLowerCase()};}
+  else return null;
+  d.id=id;var A=acctInfo(d.key);d.rem=d.dir==='in'?A.lentSum:A.owedSum;return d;}
+function unveiled(fn){var h=HIDE;HIDE=false;try{return fn();}finally{HIDE=h;}}
+function receiptRows(d){return unveiled(function(){return receiptRows0(d);});}
+function receiptRows0(d){var r=[['Dated',longDate(d.date)]];if(d.purse)r.push([d.dir==='in'?'Received into':'Paid from',pName(d.purse)]);if(d.n)r.push(['Letters touched',String(d.n)]);if(d.offset>0)r.push(['Lent and owed tallied',money(d.offset)]);if(d.note)r.push(['A line or two',d.note]);r.push([d.dir==='in'?'Still to be returned':'Still to be paid',d.rem>0.004?money(d.rem):'Nothing, all is settled']);return r;}
+function receiptHTML(d){return unveiled(function(){return receiptHTML0(d);});}
+function receiptHTML0(d){var inn=d.dir==='in';
+  return '<div class="rcpt">'+rpBloom()+'<div class="rc-b">The Dancing Letters</div><div class="rc-t">Receipt</div>'+rpFlourish()+'<div class="rc-l">'+(inn?'Received with thanks from':'Paid with grace to')+'</div><div class="rc-n">'+esc(d.who)+'</div><div class="rc-a '+(inn?'in':'out')+'">'+money(d.amount)+'</div><div class="rc-rows">'+receiptRows(d).map(function(r){return '<div class="rc-r"><span>'+r[0]+'</span><b>'+esc(r[1])+'</b></div>';}).join('')+'</div><div class="rc-k">kept with care</div><div class="rc-no">No. '+esc(String(d.id).replace(/[^a-z0-9]/gi,'').slice(-6).toUpperCase())+'</div></div>';}
+function receiptSheet(id){var d=receiptData(id);if(!d)return;openSheet('<h3>A little receipt</h3>'+receiptHTML(d)+'<div class="btnrow"><button class="btn soft" data-act="closeSheet">Not now</button><button class="btn gold" data-act="rcptImg" data-id="'+id+'">Save as a picture</button></div>');}
+function receiptPdf(id){var d=receiptData(id);if(!d)return null;var P=pdfDoc('Receipt'),cx=P.W/2,GOLD='#A8782E',WINE='#9B4A67',GREY='#85707E',INK='#43303F',inn=d.dir==='in',rows=receiptRows(d),x0=cx-150,H=300+rows.length*22+50;
+  P.rrect(x0,50,300,H,12,'#FFFCF6','#C9A85E',1.2);P.rrect(x0+6,56,288,H-12,9,null,'#E4D2A8',.5);
+  pdfBloom(P,cx,98,.5);
+  P.text(cx,142,'THE DANCING LETTERS','B',7,GREY,{align:'c',tc:2});
+  P.text(cx,176,'Receipt','X',30,WINE,{align:'c'});
+  pdfFlourish(P,cx,192,66);
+  P.text(cx,222,inn?'Received with thanks from':'Paid with grace to','I',10.5,GREY,{align:'c'});
+  P.text(cx,247,pdfFit(d.who,'B',17,250),'B',17,INK,{align:'c'});
+  P.money(cx,290,d.amount,'B',27,inn?'#3F7A58':'#9B4A67','c');
+  P.line(x0+24,308,x0+276,308,'#D9BE86',.6,'1 3');
+  var y=330;rows.forEach(function(r){P.text(x0+26,y,r[0],'I',9.5,GREY);P.text(x0+274,y,pdfFit(r[1],'R',10,170),'R',10,INK,{align:'r'});P.line(x0+26,y+7,x0+274,y+7,'#D8C9CC',.4,'1 2');y+=22;});
+  P.text(cx,y+22,'kept with care','X',15,WINE,{align:'c'});
+  P.text(cx,y+40,'No. '+String(d.id).replace(/[^a-z0-9]/gi,'').slice(-6).toUpperCase(),'B',6.5,GREY,{align:'c',tc:1.4});
+  return pdfBytes(P);}
+
+async function receiptJpeg(id){
+  var d=receiptData(id);if(!d)return null;var rows=receiptRows(d),inn=d.dir==='in';
+  try{await Promise.all(['400 90px "Pinyon Script"','italic 400 30px "EB Garamond"','700 50px "Cormorant Garamond"','600 30px "EB Garamond"'].map(function(f){return document.fonts.load(f);}));}catch(e){}
+  var W=840,H=720+rows.length*66+240,K=2,cv=document.createElement('canvas');cv.width=W*K;cv.height=H*K;var c=cv.getContext('2d');c.scale(K,K);
+  var WINE='#9B4A67',GREY='#85707E',INK='#43303F',SER='"EB Garamond",Georgia,serif',COR='"Cormorant Garamond","EB Garamond",Georgia,serif',SCR='"Pinyon Script","Snell Roundhand","Apple Chancery",cursive',cx=W/2;
+  function rr(x,y,w,h,r){c.beginPath();c.moveTo(x+r,y);c.arcTo(x+w,y,x+w,y+h,r);c.arcTo(x+w,y+h,x,y+h,r);c.arcTo(x,y+h,x,y,r);c.arcTo(x,y,x+w,y,r);c.closePath();}
+  function fit(t,font,px,maxW){var z=px;do{c.font=font.replace('#',z);if(c.measureText(t).width<=maxW||z<=14)break;z-=2;}while(true);}
+  function spaced(t,y,sp){c.textAlign='left';var w=0,i;for(i=0;i<t.length;i++)w+=c.measureText(t[i]).width+sp;w-=sp;var x=cx-w/2;for(i=0;i<t.length;i++){c.fillText(t[i],x,y);x+=c.measureText(t[i]).width+sp;}}
+  var g=c.createLinearGradient(0,0,0,H);g.addColorStop(0,'#F8EEEF');g.addColorStop(1,'#F3E7EC');c.fillStyle=g;c.fillRect(0,0,W,H);
+  c.save();c.shadowColor='rgba(150,110,120,.28)';c.shadowBlur=30;c.shadowOffsetY=10;var pg=c.createLinearGradient(0,40,0,H-40);pg.addColorStop(0,'#FFFDF8');pg.addColorStop(1,'#FFF6EA');c.fillStyle=pg;rr(40,40,W-80,H-80,34);c.fill();c.restore();
+  c.strokeStyle='#D9BE86';c.lineWidth=3;rr(40,40,W-80,H-80,34);c.stroke();c.strokeStyle='#EBDDB8';c.lineWidth=1.5;rr(56,56,W-112,H-112,26);c.stroke();
+  /* bloom */
+  var L3=[[6,27,17,'#F8CBD8',0],[6,35,14,'#F1A9BF',30],[5,42,10,'#E78AA8',0]];c.save();c.translate(cx,150);var k=1.05;c.scale(k,k);c.translate(-50,-50);
+  L3.forEach(function(l){for(var i=0;i<l[0];i++){c.save();c.translate(50,50);c.rotate((i*360/l[0]+l[4])*Math.PI/180);c.beginPath();c.ellipse(0,l[1]-50,l[2],l[2]*1.45,0,0,Math.PI*2);c.fillStyle=l[3];c.fill();c.strokeStyle='rgba(255,255,255,.7)';c.lineWidth=.8;c.stroke();c.restore();}});
+  c.beginPath();c.arc(50,50,7,0,Math.PI*2);c.fillStyle='#F8DE98';c.fill();c.strokeStyle='#C9A85E';c.lineWidth=.6;c.stroke();c.restore();
+  c.fillStyle=GREY;c.font='600 21px '+SER;spaced('THE DANCING LETTERS',250,7);
+  c.textAlign='center';c.fillStyle=WINE;c.font='400 100px '+SCR;c.fillText('Receipt',cx,350);
+  /* flourish */
+  c.strokeStyle='#C9A85E';c.lineWidth=2;c.beginPath();c.moveTo(cx-230,392);c.lineTo(cx-34,392);c.moveTo(cx+34,392);c.lineTo(cx+230,392);c.stroke();
+  for(var q=0;q<5;q++){var a=(q*72-90)*Math.PI/180;c.beginPath();c.arc(cx+15*Math.cos(a),392+15*Math.sin(a),8,0,Math.PI*2);c.fillStyle='#F6C3D2';c.fill();c.strokeStyle='#D88CA5';c.lineWidth=1;c.stroke();}
+  c.beginPath();c.arc(cx,392,6,0,Math.PI*2);c.fillStyle='#F8E2A8';c.fill();c.strokeStyle='#C9A85E';c.stroke();
+  c.fillStyle=GREY;c.textAlign='center';c.font='italic 400 36px '+SER;c.fillText(inn?'Received with thanks from':'Paid with grace to',cx,468);
+  c.fillStyle=INK;fit(d.who,'700 #px '+COR,62,560);c.textAlign='center';c.fillText(d.who,cx,540);
+  c.fillStyle=inn?'#3F7A58':'#9B4A67';fit('₱'+nf(d.amount),'700 #px '+COR,112,600);c.fillText('₱'+nf(d.amount),cx,660);
+  c.strokeStyle='#D9BE86';c.lineWidth=2;c.setLineDash([2,8]);c.beginPath();c.moveTo(100,700);c.lineTo(W-100,700);c.stroke();c.setLineDash([]);
+  var y=760;rows.forEach(function(r){c.textAlign='left';c.fillStyle=GREY;c.font='italic 400 29px '+SER;c.fillText(r[0],100,y);c.textAlign='right';c.fillStyle=INK;fit(String(r[1]),'600 #px '+SER,31,400);c.fillText(String(r[1]),W-100,y);
+    c.strokeStyle='#D8C9CC';c.lineWidth=1;c.setLineDash([1,5]);c.beginPath();c.moveTo(100,y+18);c.lineTo(W-100,y+18);c.stroke();c.setLineDash([]);y+=66;});
+  c.textAlign='center';c.fillStyle=WINE;c.font='400 58px '+SCR;c.fillText('kept with care',cx,y+50);
+  c.fillStyle=GREY;c.font='600 19px '+SER;spaced('No. '+String(d.id).replace(/[^a-z0-9]/gi,'').slice(-6).toUpperCase(),y+88,5);
+  return await new Promise(function(res){cv.toBlob(function(b){res(b);},'image/jpeg',.93);});
+}
+async function saveImage(blob,name){
+  try{var dl=window.claude&&window.claude.use?await window.claude.use('downloads'):null;if(dl){await dl.save({filename:name,data:blob});toast('Your receipt is saved.');return;}}catch(e){if(e&&e.code==='declined')return;}
+  try{var file=new File([blob],name,{type:'image/jpeg'});if(navigator.canShare&&navigator.canShare({files:[file]})){await navigator.share({files:[file],title:'Receipt'});return;}}catch(e){if(e&&e.name==='AbortError')return;}
+  try{var u=URL.createObjectURL(blob),an=document.createElement('a');an.href=u;an.download=name;document.body.appendChild(an);an.click();setTimeout(function(){document.body.removeChild(an);URL.revokeObjectURL(u);},2000);toast('Your receipt is saved.');}catch(e){toast('Saving is not available here.');}
+}
+function cardYearFig(months){return pcards().map(function(c){var f={c:c,o:pcSigned(c.id,months[0]),cl:pcSigned(c.id,nextKey(months[months.length-1])),top:0,wd:0,sp:0,rc:0,cats:{}};months.forEach(function(k){(S.months[k]||[]).forEach(function(e){if(e.type==='transfer'&&e.toPc===c.id)f.top+=e.amount;else if(e.type==='transfer'&&e.fromPc===c.id)f.wd+=e.amount;else if(e.type==='ctx'&&e.pc===c.id){if(e.dir==='in')f.rc+=e.amount;else{f.sp+=e.amount;var q=e.cat||'Sundries';f.cats[q]=(f.cats[q]||0)+e.amount;}}});});f.top3=Object.keys(f.cats).map(function(k){return [k,f.cats[k]];}).sort(function(a,b){return b[1]-a[1];}).slice(0,3);return f;});}
+function cardYearHTML(months){var R=cardYearFig(months);if(!R.length)return '';var tot=0;R.forEach(function(x){tot+=x.cl;});
+  var h='<div class="rp-sheet" style="break-before:page"><div class="rp-h"><div class="rp-b">The Dancing Letters</div><div class="rp-t0">The Cards</div><div class="rp-p">The year, upon your cards</div>'+rpFlourish()+'</div>';
+  h+='<div class="rp-tiles"><div class="rp-tile end" style="grid-column:1/-1"><span>Held upon all cards at the close</span><b class="gild">'+money(tot)+'</b></div></div><p class="rp-note">Kept apart from the purses, and not counted in the fortune.</p>';
+  R.forEach(function(x){h+='<h4>'+esc(x.c.name)+'</h4>'+rpTable(['','Sum'],[['Held at the start of the year',x.o],['Topped up from purses',x.top],['Withdrawn to purses',x.wd],['Spent with the card',x.sp],['Received upon the card',x.rc],['Held at the close',x.cl]].map(function(r,i){return '<tr><td>'+(i===5?'<b>'+r[0]+'</b>':r[0])+'</td><td class="r nw">'+(i===5?'<b>'+money(r[1])+'</b>':money(r[1]))+'</td></tr>';}));
+    if(x.top3.length)h+='<p class="rp-note" style="text-align:left;margin-top:6px">Most spent upon '+x.top3.map(function(t){return esc(t[0])+' ('+money(t[1])+')';}).join(', ')+'.</p>';});
+  return h+'<div class="rp-f">Written with care in the Dancing Letters</div></div>';}
 function chroniclePdf(mode,key,withList){
   var F=rpFigures(mode,key),title=mode==='month'?monthName(key):key,P=pdfDoc('The Dancing Letters, '+title),L=P.L,R=P.R,W=R-L,GOLD='#A8782E',WINE='#9B4A67',GREY='#85707E',INK='#43303F',cx=P.W/2;
   if(mode==='year'){
@@ -2369,6 +2615,17 @@ function chroniclePdf(mode,key,withList){
     var gy=724;pdfWrap(gl.join('  ·  '),'I',12,400).forEach(function(t){P.text(cx,gy,t,'I',12,GREY,{align:'c'});gy+=16;});
     P.text(cx,782,'kept with care','I',20,WINE,{align:'c'});
     P.page();
+    var CY=cardYearFig(F.months);
+    if(CY.length){
+      P.text(cx,P.y+8,'THE DANCING LETTERS','B',8,GREY,{align:'c',tc:3.2});P.text(cx,P.y+46,'The Cards','I',34,WINE,{align:'c'});P.text(cx,P.y+66,'The year, upon your cards','I',12.5,GREY,{align:'c'});pdfFlourish(P,cx,P.y+80,90);P.y+=100;
+      var ctot=0;CY.forEach(function(x){ctot+=x.cl;});
+      P.text(cx,P.y+10,'HELD UPON ALL CARDS AT THE CLOSE','B',7.5,GREY,{align:'c',tc:2.2});P.money(cx,P.y+42,ctot,'B',30,GOLD,'c');P.text(cx,P.y+62,'Kept apart from the purses, and not counted in the fortune.','I',9.5,GREY,{align:'c'});P.y+=80;
+      CY.forEach(function(x){P.ensure(200);P.y+=10;var w=P.text(L,P.y+12,pdfFit(x.c.name,'X',15,300),'X',15,WINE);P.line(L+w+10,P.y+8,R,P.y+8,'#D9BE86',.6);P.y+=26;
+        [['Held at the start of the year',x.o],['Topped up from purses',x.top],['Withdrawn to purses',x.wd],['Spent with the card',x.sp],['Received upon the card',x.rc],['Held at the close',x.cl]].forEach(function(r,i){P.ensure(20);P.text(L+4,P.y+11,r[0],i===5?'B':'R',10,INK);P.money(R,P.y+11,r[1],i===5?'B':'R',9.5,INK,'r');P.line(L,P.y+17,R,P.y+17,'#D8C9CC',.4,'1 2');P.y+=19;});
+        if(x.top3.length){P.ensure(30);P.y+=4;pdfWrap('Most spent upon '+x.top3.map(function(t){return t[0]+' (P'+nf(t[1])+')';}).join(', ')+'.','I',9.5,R-L-8).forEach(function(t){P.text(L+4,P.y+11,t,'I',9.5,GREY);P.y+=13;});}
+        P.y+=8;});
+      P.page();
+    }
   }
   /* header */
   P.text(cx,P.y+8,'THE DANCING LETTERS','B',8,GREY,{align:'c',tc:3.2});
@@ -2385,9 +2642,13 @@ function chroniclePdf(mode,key,withList){
   var RC=[300,385,470,555];
   if(mode==='year'){head('Month by month');thead([[L,'MONTH','l'],[RC[0],'BROUGHT FORWARD','r'],[RC[1],'ARRIVED','r'],[RC[2],'DEPARTED','r'],[RC[3],'AT THE CLOSE','r']]);
     F.ms.forEach(function(x){P.ensure(20);P.text(L+2,P.y+11,monthName(x.k).split(' ')[0],'R',10,INK);P.money(RC[0],P.y+11,x.s.start,'R',9.5,INK,'r');P.money(RC[1],P.y+11,x.s.inc,'R',9.5,INK,'r');P.money(RC[2],P.y+11,x.s.exp,'R',9.5,INK,'r');P.money(RC[3],P.y+11,x.s.end,'R',9.5,INK,'r');P.line(L,P.y+17,R,P.y+17,'#D8C9CC',.4,'1 2');P.y+=19;});}
-  head('The four purses');thead([[L,'PURSE','l'],[RC[0],'OPENING','r'],[RC[1],'COIN IN','r'],[RC[2],'COIN OUT','r'],[RC[3],'CLOSING','r']]);
+  head('The purses');thead([[L,'PURSE','l'],[RC[0],'OPENING','r'],[RC[1],'COIN IN','r'],[RC[2],'COIN OUT','r'],[RC[3],'CLOSING','r']]);
   PURSES.forEach(function(p){var o=summary(F.months[0]).op[p.id],cl=summary(nextKey(F.months[F.months.length-1])).op[p.id],fi=0,fo=0;F.months.forEach(function(k){var s=summary(k);fi+=s.fin[p.id];fo+=s.fout[p.id];});
     P.ensure(20);P.ellipse(L+5,P.y+8,3.4,3.4,p.color,null);P.text(L+14,P.y+11,p.name,'R',10,INK);P.money(RC[0],P.y+11,o,'R',9.5,INK,'r');P.money(RC[1],P.y+11,fi,'R',9.5,INK,'r');P.money(RC[2],P.y+11,fo,'R',9.5,INK,'r');P.money(RC[3],P.y+11,cl,'R',9.5,INK,'r');P.line(L,P.y+17,R,P.y+17,'#D8C9CC',.4,'1 2');P.y+=19;});
+  var CF=pcFigures(F.months);
+  if(CF.length){head('The card case');P.text(L+2,P.y+4,'Held upon your cards, apart from the purses. A top-up leaves a purse and arrives here.','I',9,GREY);P.y+=14;thead([[L,'CARD','l'],[RC[0],'OPENING','r'],[RC[1],'ARRIVED','r'],[RC[2],'DEPARTED','r'],[RC[3],'CLOSING','r']]);
+    CF.forEach(function(x){P.ensure(20);P.ellipse(L+5,P.y+8,3.4,3.4,'#B0707E',null);P.text(L+14,P.y+11,pdfFit(x.c.name,'R',10,170),'R',10,INK);P.money(RC[0],P.y+11,x.o,'R',9.5,INK,'r');P.money(RC[1],P.y+11,x.fi,'R',9.5,INK,'r');P.money(RC[2],P.y+11,x.fo,'R',9.5,INK,'r');P.money(RC[3],P.y+11,x.cl,'R',9.5,INK,'r');P.line(L,P.y+17,R,P.y+17,'#D8C9CC',.4,'1 2');P.y+=19;});
+    var CT=pcTotals(CF);P.ensure(22);P.text(L+14,P.y+11,'Held upon all cards','B',10,INK);P.money(RC[0],P.y+11,CT.o,'B',9.5,INK,'r');P.money(RC[1],P.y+11,CT.fi,'B',9.5,INK,'r');P.money(RC[2],P.y+11,CT.fo,'B',9.5,INK,'r');P.money(RC[3],P.y+11,CT.cl,'B',9.5,INK,'r');P.y+=22;}
   function cats(list,tot){
     if(!list.length){P.text(L+2,P.y+11,'None in this period.','I',10,GREY);P.y+=20;return;}
     list.forEach(function(x){P.ensure(22);var ci=catInfo(x[0]),pc=tot>0?x[1]/tot:0;
@@ -2408,7 +2669,7 @@ function chroniclePdf(mode,key,withList){
       P.text(L+2,P.y+11,shortDate(x.date),'R',9.5,INK);
       P.text(88,P.y+11,pdfFit(ttl,'B',10,262),'B',10,INK);
       var tw2=P.text(88,P.y+22,tag,'B',6.3,PDF_TAG[t]||GREY,{tc:.9});if(extra)P.text(88+tw2+6,P.y+22,pdfFit(extra,'I',8,262-tw2-6),'I',8,GREY);
-      P.text(362,P.y+11,pdfFit(pName(x.purse)+(t==='transfer'?' to '+pName(x.to):''),'R',9.5,120),'R',9.5,INK);
+      P.text(362,P.y+11,pdfFit(fromName(x)+(t==='transfer'?' to '+toName(x):''),'R',9.5,120),'R',9.5,INK);
       P.money(R,P.y+11,t==='expense'||t==='receivable'?-x.amount:x.amount,'R',9.5,t==='income'?'#3F7A58':INK,'r',{plus:t==='income'});
       P.line(L,P.y+28,R,P.y+28,'#D8C9CC',.4,'1 2');P.y+=31;});
   }
